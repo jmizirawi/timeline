@@ -362,6 +362,7 @@ people:
     url: https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Noah/
     description: >-
       Son of Lamech and a righteous man who proved himself faultless among his contemporaries. He built an ark for the saving of his household and through him true worship survived the Flood.
+    imageUrl: https://cms-imgp.jw-cdn.org/img/p/fmh/univ/pt/fmh_univ_md.jpg
     born: -2970
     lifeEvents:
       - startDate: -2970
@@ -376,24 +377,34 @@ people:
         title: Noah becomes father to Japheth
         description: "Noah's first son. Date Reasoning: Born about 20 years after the divine decree (2490 - 20 = 2470)."
         url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Noah/#:~:text=About%2020%20years%20after%20that%2C%20Noah%E2%80%99s%20first%20son"
+        imageUrl: https://cms-imgp.jw-cdn.org/img/p/2018282/univ/art/2018282_univ_lsr_lg.jpg
       - startDate: -2468
         title: Noah becomes father to Shem
-        description: "Noah becomes father to Shem. Date Reasoning: Shem was born two years after Japheth (2470 - 2 = 2468)."
+        description: "Second son. Date Reasoning: Shem was born two years after Japheth (2470 - 2 = 2468)."
         url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Noah/#:~:text=Shem%2C%20was%20born%20two%20years%20later"
+        imageUrl: https://cms-imgp.jw-cdn.org/img/p/1102013272/univ/art/1102013272_univ_cnt_2_xl.jpg
       - startDate: -2466
         startDateCertainty: guess
         title: Noah becomes father to Ham
-        description: "Noah becomes father to Ham. Date Reasoning: The time of Ham's birth is not stated, but born before ark instructions."
+        description: "Third son. Date Reasoning: The time of Ham's birth is not stated, but he was born before the ark instructions were given."
         url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Noah/#:~:text=The%20time%20of%20Ham%E2%80%99s%20birth%20is%20not%20stated"
+      - startDate: -2420
+        startDateCertainty: guess
+        title: Noah begins building the ark (Gen 6:13-18)
+        description: "God commanded Noah to build an ark to preserve his family and the animals. Date Reasoning: The Bible doesn't give a specific start date for construction, but the flood occurred in 2370 B.C.E. and building the ark likely took 40–50 years, placing the start of construction around 2420–2410 B.C.E."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Noah/#:~:text=likely%20that%20only%2040%20or%2050%20years%20then%20remained%20before%20the%20Deluge."
+        imageUrl: https://cms-imgp.jw-cdn.org/img/p/1102025902/univ/art/1102025902_univ_cnt_1_xl.jpg
       - startDate: -2370
         title: Noah and family enter the ark (Gen 7:13)
-        description: "Noah and his family entered the ark. Date Reasoning: In the 600th year of Noah's life (2970 - 600 = 2370)."
+        description: "Noah, his wife, his three sons, and their wives entered the ark. Date Reasoning: In the 600th year of Noah's life (2970 - 600 = 2370)."
         url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Noah/#:~:text=Noah%20went%20in%2C%20and%20his%20sons%20and%20his%20wife"
+        imageUrl: https://cms-imgp.jw-cdn.org/img/p/1102016132/univ/art/1102016132_univ_lsr_lg.jpg
       - startDate: -2369
         location: Mountains of Ararat
         title: Noah and his family leave the ark (Gen 8:18)
         description: "Noah and his family came out onto an earth freshly washed clean. Date Reasoning: After about one year in the ark."
         url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Noah/#:~:text=After%20about%20one%20year%20in%20the%20ark%2C%20Noah%20and%20his%20family%20came%20out"
+        imageUrl: https://cms-imgp.jw-cdn.org/img/p/1102011085/univ/art/1102011085_univ_cnt_2_xl.jpg
       - startDate: -2369
         startDateCertainty: after
         title: Noah's Intoxication (Gen 9:20, 21)
@@ -6813,6 +6824,14 @@ events:
     startDate: -2370
     description: (Gen 7:6-11) The flood lasted for about 1 year. There was an incessant torrential downpour for “forty days and forty nights”; “the waters continued overwhelming the earth” a hundred and fifty days. (Ge 7:4, 12, 24) Five months after the downpour began, the ark “came to rest on the mountains of Ararat.” (Ge 8:4) It was nearly two and a half months later before “the tops of the mountains appeared” (Ge 8:5), another three months before Noah removed the ark’s covering to see that the earth had practically drained (Ge 8:13), and nearly two months later when the door was opened and the survivors set foot on dry ground once again. (Ge 8:14-18)
     endDate: -2369
+
+  - id: confusion-of-languages-babel
+    title: Confusion of Languages at Babel
+    url: https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Babel/
+    imageUrl: https://cms-imgp.jw-cdn.org/img/p/2013646/univ/art/2013646_univ_lsr_lg.jpg
+    startDate: -2269
+    startDateCertainty: circa
+    description: (Gen 11:1-9) Under Nimrod's leadership, men in the land of Shinar began building a city and a tower "with its top in the heavens" to make a celebrated name for themselves, contrary to God's command to fill the earth. Jehovah confused their language so they could not understand one another, and scattered them over all the earth; the city was therefore named Babel, meaning "Confusion." This took place in the days of Peleg (2269–2030 B.C.E.), for "in his days the earth was divided."
 
   - id: 430-year-period
     title: 430 Year Period
