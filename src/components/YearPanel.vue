@@ -179,7 +179,7 @@ function eventDates(e: TimelineEvent) {
       </div>
 
       <!-- Content -->
-      <div class="panel-content">
+      <div class="panel-content custom-scrollbar">
 
         <!-- Empty state -->
         <p v-if="hasNothing" class="empty-state">Nothing found at this date.</p>

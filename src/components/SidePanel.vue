@@ -4,6 +4,7 @@ import { storeToRefs } from 'pinia';
 import { formatDateWithCertainty } from '../utils/time';
 import { getCategoryColor } from '../utils/colors';
 import type { Person, TimelineEvent } from '../types';
+import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue';
 
 
 const store = useTimelineStore();
@@ -24,6 +25,123 @@ function isGlobalEvent(entity: any): entity is TimelineEvent {
 function getDotStyle(entity: any) {
     return { backgroundColor: getCategoryColor(entity) };
 }
+
+// Bottom-sheet drag behavior (mobile, < 768px)
+const SNAP_PEEK = 0.30;
+const SNAP_HALF = 0.55;
+const SNAP_FULL = 0.90;
+const FLING_VELOCITY = 0.5; // px/ms — signed speed threshold to count as a fling
+const CLOSE_VELOCITY = 0.7; // px/ms — downward fling that dismisses outright
+const CLOSE_THRESHOLD = 0.6; // released below 60% of peek height → close
+
+const isMobile = ref(false);
+const panelHeight = ref<number | null>(null);
+const isDragging = ref(false);
+const panelRef = ref<HTMLElement | null>(null);
+
+let dragStartY = 0;
+let dragStartHeight = 0;
+let sampleY = 0;
+let sampleTime = 0;
+
+function checkMobile() {
+  isMobile.value = window.innerWidth < 768;
+}
+
+function getSnaps() {
+  const vh = window.innerHeight;
+  return { peek: vh * SNAP_PEEK, half: vh * SNAP_HALF, full: vh * SNAP_FULL };
+}
+
+function nearestSnap(h: number) {
+  const { peek, half, full } = getSnaps();
+  return [peek, half, full].reduce((a, b) => Math.abs(b - h) < Math.abs(a - h) ? b : a);
+}
+
+function onDragStart(e: TouchEvent) {
+  if (!isMobile.value || !panelRef.value) return;
+  const touch = e.touches[0];
+  dragStartY = touch.clientY;
+  dragStartHeight = panelRef.value.getBoundingClientRect().height;
+  sampleY = touch.clientY;
+  sampleTime = Date.now();
+  isDragging.value = true;
+}
+
+function onDragMove(e: TouchEvent) {
+  if (!isDragging.value) return;
+  const touch = e.touches[0];
+  const deltaY = touch.clientY - dragStartY;
+  const newHeight = dragStartHeight - deltaY;
+  const { full } = getSnaps();
+  panelHeight.value = Math.max(60, Math.min(full, newHeight));
+  const now = Date.now();
+  if (now - sampleTime > 30) {
+    sampleY = touch.clientY;
+    sampleTime = now;
+  }
+}
+
+function onDragEnd(e: TouchEvent) {
+  if (!isDragging.value) return;
+  isDragging.value = false;
+
+  const endY = e.changedTouches[0].clientY;
+  const endTime = Date.now();
+  const dt = Math.max(1, endTime - sampleTime);
+  const dy = endY - sampleY;
+  const velocity = -dy / dt; // positive = upward swipe = panel growing
+
+  const { peek, half, full } = getSnaps();
+  const h = panelHeight.value ?? half;
+
+  if (velocity < -CLOSE_VELOCITY) { close(); return; }
+  if (velocity > FLING_VELOCITY) {
+    panelHeight.value = h < half ? half : full;
+    return;
+  }
+  if (velocity < -FLING_VELOCITY) {
+    if (h > half) panelHeight.value = half;
+    else if (h > peek) panelHeight.value = peek;
+    else close();
+    return;
+  }
+  if (h < peek * CLOSE_THRESHOLD) { close(); return; }
+  panelHeight.value = nearestSnap(h);
+}
+
+const panelStyle = computed(() => {
+  if (!isMobile.value) return undefined;
+  const fallback = typeof window !== 'undefined' ? window.innerHeight * SNAP_HALF : 0;
+  const h = panelHeight.value ?? fallback;
+  return {
+    height: `${h}px`,
+    maxHeight: 'none',
+    transition: isDragging.value
+      ? 'none'
+      : 'transform 300ms ease-in-out, height 280ms cubic-bezier(0.32, 0.72, 0, 1)',
+    willChange: isDragging.value ? 'height' : 'auto',
+  };
+});
+
+watch(selectedEntity, (val) => {
+  if (val && isMobile.value) {
+    panelHeight.value = window.innerHeight * SNAP_HALF;
+  }
+});
+
+function onAfterLeave() {
+  panelHeight.value = null;
+}
+
+onMounted(() => {
+  checkMobile();
+  window.addEventListener('resize', checkMobile);
+});
+
+onBeforeUnmount(() => {
+  window.removeEventListener('resize', checkMobile);
+});
 </script>
 
 <template>
@@ -34,10 +152,33 @@ function getDotStyle(entity: any) {
     leave-active-class="panel-transition-leave-active"
     leave-from-class="panel-transition-leave-from"
     leave-to-class="panel-transition-leave-to"
+    @after-leave="onAfterLeave"
   >
-    <div v-if="selectedEntity" class="side-panel linen-texture">
-      <!-- Header -->
-      <div class="panel-header">
+    <div
+      v-if="selectedEntity"
+      ref="panelRef"
+      :style="panelStyle"
+      class="side-panel linen-texture"
+    >
+      <!-- Drag handle (mobile only via CSS) -->
+      <div
+        class="drag-handle"
+        @touchstart.passive="onDragStart"
+        @touchmove.passive="onDragMove"
+        @touchend.passive="onDragEnd"
+        @touchcancel.passive="onDragEnd"
+      >
+        <div class="drag-handle-bar"></div>
+      </div>
+
+      <!-- Header (draggable on mobile) -->
+      <div
+        class="panel-header"
+        @touchstart.passive="onDragStart"
+        @touchmove.passive="onDragMove"
+        @touchend.passive="onDragEnd"
+        @touchcancel.passive="onDragEnd"
+      >
         <div>
           <h2 class="panel-title">
             {{ isPerson(selectedEntity) ? selectedEntity.name : selectedEntity.title }}
@@ -64,13 +205,13 @@ function getDotStyle(entity: any) {
             </span>
           </p>
         </div>
-        <button @click="close" class="icon-btn">
+        <button @click="close" class="icon-btn" @touchstart.stop @touchmove.stop @touchend.stop>
           <X class="close-icon" />
         </button>
       </div>
 
       <!-- Content -->
-      <div class="panel-content">
+      <div class="panel-content custom-scrollbar">
 
         <img v-if="isPerson(selectedEntity) && selectedEntity.imageUrl" :src="selectedEntity.imageUrl" class="person-image" />
         <img v-if="isGlobalEvent(selectedEntity) && selectedEntity.imageUrl" :src="selectedEntity.imageUrl" class="event-image" />
@@ -157,7 +298,6 @@ function getDotStyle(entity: any) {
   left: 0;
   right: 0;
   bottom: 0;
-  max-height: 50vh;
   height: auto;
   border-top: 1px solid $color-border-main;
   max-width: 100%;
@@ -182,6 +322,30 @@ function getDotStyle(entity: any) {
     border-top: 0;
     border-radius: 0;
   }
+}
+
+.drag-handle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.5rem 0 0.25rem;
+  background-color: rgba($color-bg-secondary, 0.3);
+  touch-action: none;
+  cursor: grab;
+  flex-shrink: 0;
+
+  &:active { cursor: grabbing; }
+
+  @media (min-width: 768px) {
+    display: none;
+  }
+}
+
+.drag-handle-bar {
+  width: 2.5rem;
+  height: 0.25rem;
+  background-color: rgba($color-fg-secondary, 0.4);
+  border-radius: 9999px;
 }
 
 .panel-transition-enter-active,
@@ -210,12 +374,18 @@ function getDotStyle(entity: any) {
 
 
 .panel-header {
-  padding: 1.5rem;
+  padding: 0.5rem 1.5rem;
   border-bottom: 1px solid $color-border-main;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  background-color: rgba($color-bg-secondary, 0.3); 
+  background-color: rgba($color-bg-secondary, 0.3);
+  touch-action: none;
+  flex-shrink: 0;
+
+  @media (min-width: 768px) {
+    touch-action: auto;
+  }
 }
 
 .panel-title {
