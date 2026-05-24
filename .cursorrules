@@ -42,7 +42,7 @@ When asked to "enhance" data for a biblical figure, follow this strict protocol:
 2.  **Description**:
     -   Write a 2-4 sentence summary based on the *Insight* article.
     -   Ensure it captures key biographical details and spiritual significance.
-3.  **URL**: Add the direct URL to the *Insight* article without a text fragment.
+3.  **URL**: Add the direct URL to the *Insight* or *All Scripture Is Inspired of God and Beneficial* article without a text fragment.
 4.  **Dates**:
     -   Confirm the `born` date is correct based on the source.
     -   If the date is estimated or uncertain, add `bornDateCertainty: "guess"` (or appropriate value).
