@@ -61,6 +61,7 @@ function nearestSnap(h: number) {
 function onDragStart(e: TouchEvent) {
   if (!isMobile.value || !panelRef.value) return;
   const touch = e.touches[0];
+  if (!touch) return;
   dragStartY = touch.clientY;
   dragStartHeight = panelRef.value.getBoundingClientRect().height;
   sampleY = touch.clientY;
@@ -71,6 +72,7 @@ function onDragStart(e: TouchEvent) {
 function onDragMove(e: TouchEvent) {
   if (!isDragging.value) return;
   const touch = e.touches[0];
+  if (!touch) return;
   const deltaY = touch.clientY - dragStartY;
   const newHeight = dragStartHeight - deltaY;
   const { full } = getSnaps();
@@ -86,7 +88,7 @@ function onDragEnd(e: TouchEvent) {
   if (!isDragging.value) return;
   isDragging.value = false;
 
-  const endY = e.changedTouches[0].clientY;
+  const endY = e.changedTouches[0]?.clientY ?? sampleY;
   const endTime = Date.now();
   const dt = Math.max(1, endTime - sampleTime);
   const dy = endY - sampleY;
