@@ -1,4 +1,5 @@
 people:
+
   - id: hammurabi
     name: Hammurabi
     born: -1810
@@ -14,6 +15,7 @@ people:
         title: Begins reign as King of Babylon
       - startDate: -1750
         title: Died
+
   - id: laozi
     name: Laozi (Lao Tzu)
     born: -600
@@ -27,6 +29,7 @@ people:
         title: Born
       - startDate: -500
         title: Died
+
   - id: zoroaster
     name: Zoroaster
     born: -599
@@ -40,6 +43,7 @@ people:
         title: Born
       - startDate: -522
         title: Died
+
   - id: mahavira
     name: Mahavira
     born: -599
@@ -51,6 +55,7 @@ people:
         title: Born
       - startDate: -527
         title: Died
+
   - id: pythagoras
     name: Pythagoras
     born: -570
@@ -62,6 +67,7 @@ people:
         title: Pythagoras dies
     died: -495
     url: https://en.wikipedia.org/wiki/Pythagoras
+
   - id: siddhartha-gautama
     name: Siddhartha Gautama (The Buddha)
     born: -563
@@ -75,6 +81,7 @@ people:
         title: Born
       - startDate: -483
         title: Died
+
   - id: confucius
     name: Confucius (Kong Fuzi)
     born: -551
@@ -86,6 +93,7 @@ people:
         title: Born
       - startDate: -479
         title: Died
+
   - id: socrates
     name: Socrates
     born: -470
@@ -97,6 +105,7 @@ people:
         title: Born
       - startDate: -399
         title: Executed
+
   - id: plato
     name: Plato
     born: -427
@@ -108,6 +117,7 @@ people:
         title: Born
       - startDate: -347
         title: Died
+
   - id: aristotle
     name: Aristotle
     born: -384
@@ -119,6 +129,7 @@ people:
       - startDate: -322
         title: Aristotle dies
     died: -322
+
   - id: alexander-the-great
     name: Alexander the Great
     born: -356
@@ -136,6 +147,7 @@ people:
         title: Greek army conquors Gaza, Philistine captial
       - startDate: -323
         title: Died
+
   - id: emperor-ashoka
     name: Emperor Ashoka
     born: -304
@@ -156,6 +168,7 @@ people:
         title: Hosts Third Buddhist Council at Pataliputra; commissions Buddhist missions across Asia
       - startDate: -232
         title: Died
+
   - id: qin-shi-huang
     name: Qin Shi Huang
     born: -259
@@ -169,6 +182,7 @@ people:
         title: Becomes first Emperor of unified China
       - startDate: -210
         title: Died
+
   - id: judas-maccabeus
     name: Judas Maccabeus
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/judas-maccabeus/
@@ -183,6 +197,7 @@ people:
         title: Maccabaeus rededicated cleansed temple to Jehovah with festival (Hanukkah)
     died: -90
     diedCertainty: guess
+
   - id: john-hyrcanus
     name: John Hyrcanus
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/john-hyrcanus/
@@ -199,6 +214,7 @@ people:
         title: Forces coversion/circumcision on Idumeans (Edomites)
     died: -64
     diedCertainty: guess
+
   - id: antipater-i-the-idumaean
     name: Antipater I the Idumaean
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/antipater-i-the-idumaean/
@@ -215,6 +231,7 @@ people:
       - startDate: -43
         title: Antipater I dies
     died: -43
+
   - id: alexander-jannaeus
     name: Alexander Jannaeus
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/alexander-jannaeus/
@@ -228,6 +245,7 @@ people:
       - startDate: -76
         title: Alexander dies
     died: -76
+
   - id: julius-caesar
     name: Julius Caesar
     born: -100
@@ -239,6 +257,7 @@ people:
         title: Born
       - startDate: -44
         title: Assassinated
+
   - id: cleopatra-vii
     name: Cleopatra VII
     born: -69
@@ -252,6 +271,7 @@ people:
         title: Begins reign
       - startDate: -30
         title: Died
+
   - id: augustus
     name: Augustus
     born: -63
@@ -265,6 +285,7 @@ people:
         title: Becomes Emperor
       - startDate: 14
         title: Died
+
   - id: philip-the-tetrarch
     name: Philip the Tetrarch
     born: -20
@@ -280,6 +301,7 @@ people:
         title: Dies
     died: 34
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/philip/
+
   - id: josephus
     name: Josephus
     born: 37
@@ -291,6 +313,7 @@ people:
     died: 137
     diedCertainty: guess
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/josephus/
+
   - id: ignatius-of-antioch
     name: Ignatius of Antioch
     born: 50
@@ -305,6 +328,7 @@ people:
     died: 150
     diedCertainty: guess
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/ignatius-of-antioch/
+
   - id: polycarp-of-smyrna
     name: Polycarp of Smyrna
     born: 69
@@ -318,6 +342,7 @@ people:
         title: Polycarp martyred for refusing to burn incense to the Roman Emperor
     died: 155
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/polycarp-of-smyrna/
+
   - id: justin-martyr
     name: Justin Martyr
     born: 100
@@ -335,6 +360,7 @@ people:
     died: 165
     diedCertainty: guess
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/justin-martyr/
+
   - id: irenaeus
     name: Irenaeus
     born: 130
@@ -348,6 +374,7 @@ people:
         title: Irenaeus dies
     died: 202
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/irenaeus/
+
   - id: athenagoras-of-athens
     name: Athenagoras of Athens
     born: 133
@@ -361,6 +388,7 @@ people:
         title: Athenagoras dies
     died: 190
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/athenagoras-of-athens/
+
   - id: nagarjuna
     name: Nagarjuna
     born: 150
@@ -379,6 +407,7 @@ people:
       - startDate: 250
         startDateCertainty: circa
         title: Died
+
   - id: tertullian
     name: Tertullian
     born: 155
@@ -395,6 +424,7 @@ people:
         title: Tertullian dies
     died: 220
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/tertullian/
+
   - id: cyprian-of-carthage
     name: Cyprian of Carthage
     born: 210
@@ -409,6 +439,7 @@ people:
     died: 310
     diedCertainty: guess
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/cyprian-of-carthage/
+
   - id: arius
     name: Arius
     born: 256
@@ -435,6 +466,7 @@ people:
         title: Constantine recalls Arius from exile after receiving his written statement of faith
       - startDate: 336
         title: Dies suddenly in Constantinople on the eve of his planned reinstatement to the Alexandrian church
+
   - id: constantine
     name: Constantine
     born: 272
@@ -454,6 +486,7 @@ people:
         title: Constantine dies (65 years)
     died: 337
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/emperor-constantine/
+
   - id: augustine-of-hippo
     name: Augustine of Hippo
     born: 354
@@ -470,6 +503,7 @@ people:
         title: Augustine dies
     died: 430
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/augustine-of-hippo/
+
   - id: muhammad
     name: Muhammad
     born: 570
@@ -506,6 +540,7 @@ people:
         title: Died in Medina; Abu Bakr becomes first caliph
     died: 632
     url: https://en.wikipedia.org/wiki/Muhammad
+
   - id: abu-bakr
     name: Abu Bakr
     born: 573
@@ -523,6 +558,7 @@ people:
         title: Died of illness
     died: 634
     url: https://en.wikipedia.org/wiki/Abu_Bakr
+
   - id: prince-shotoku
     name: Prince Shotoku
     born: 574
@@ -540,6 +576,7 @@ people:
         title: Builds Horyuji temple complex, one of the world's oldest surviving wooden structures
       - startDate: 622
         title: Died
+
   - id: uthman-ibn-affan
     name: Uthman ibn Affan
     born: 576
@@ -561,6 +598,7 @@ people:
         title: Assassinated by rebels in Medina
     died: 656
     url: https://en.wikipedia.org/wiki/Uthman
+
   - id: umar-ibn-al-khattab
     name: Umar ibn al-Khattab
     born: 583
@@ -583,6 +621,7 @@ people:
         title: Assassinated by a Persian slave in Medina
     died: 644
     url: https://en.wikipedia.org/wiki/Umar
+
   - id: ali
     name: Ali ibn Abi Talib
     born: 600
@@ -606,6 +645,7 @@ people:
         title: Assassinated in Kufa by a Kharijite; Muawiyah establishes Umayyad Caliphate
     died: 661
     url: https://en.wikipedia.org/wiki/Ali
+
   - id: charlemagne
     name: Charlemagne
     born: 747
@@ -619,6 +659,7 @@ people:
         title: Crowned Emperor
       - startDate: 814
         title: Died
+
   - id: adi-shankaracharya
     name: Adi Shankaracharya
     born: 788
@@ -632,6 +673,7 @@ people:
         title: Writes commentaries on the Upanishads and Bhagavad Gita
       - startDate: 820
         title: Died
+
   - id: ramanuja
     name: Ramanuja
     born: 1017
@@ -643,6 +685,7 @@ people:
         title: Born in Tamil Nadu
       - startDate: 1137
         title: Died
+
   - id: william-the-conqueror
     name: William the Conqueror
     born: 1028
@@ -656,6 +699,7 @@ people:
         title: Battle of Hastings
       - startDate: 1087
         title: Died
+
   - id: genghis-khan
     name: Genghis Khan
     born: 1162
@@ -667,6 +711,7 @@ people:
         title: Genghis dies
     died: 1227
     url: https://en.wikipedia.org/wiki/Genghis_Khan
+
   - id: christopher-columbus
     name: Christopher Columbus
     born: 1451
@@ -680,6 +725,7 @@ people:
         title: Discover Americas
       - startDate: 1506
         title: Died
+
   - id: leonardo-da-vinci
     name: Leonardo da Vinci
     born: 1452
@@ -691,6 +737,7 @@ people:
         title: Born
       - startDate: 1519
         title: Died
+
   - id: guru-nanak
     name: Guru Nanak
     born: 1469
@@ -702,6 +749,7 @@ people:
         title: Born
       - startDate: 1539
         title: Died
+
   - id: galileo-galilei
     name: Galileo Galilei
     born: 1564
@@ -713,6 +761,7 @@ people:
         title: Born
       - startDate: 1642
         title: Died
+
   - id: william-shakespeare
     name: William Shakespeare
     born: 1564
@@ -724,6 +773,7 @@ people:
         title: Born
       - startDate: 1616
         title: Died
+
   - id: isaac-newton
     name: Isaac Newton
     born: 1642
@@ -735,6 +785,7 @@ people:
         title: Newton dies
     died: 1727
     url: https://en.wikipedia.org/wiki/Isaac_Newton
+
   - id: Wahhab
     name: Wahhab
     born: 1703
@@ -746,6 +797,7 @@ people:
         title: Wahhab died
     died: 1792
     url: https://en.wikipedia.org/wiki/Muhammad_ibn_Abd_al-Wahhab
+
   - id: joseph-smith
     name: Joseph Smith
     born: 1805
@@ -759,6 +811,7 @@ people:
         title: Publishes the Book of Mormon; founds the Church of Christ
       - startDate: 1844
         title: Killed by a mob in Carthage, Illinois
+
   - id: charles-darwin
     name: Charles Darwin
     born: 1809
@@ -772,6 +825,7 @@ people:
         title: Publishes On the Origin of Species
       - startDate: 1882
         title: Died
+
   - id: otto-von-bismarck
     name: Otto Von Bismarck
     born: 1815
@@ -783,6 +837,7 @@ people:
         title: Masterminds Unification of German Empire
     died: 1898
     url: https://en.wikipedia.org/wiki/Otto_von_Bismarck
+
   - id: karl-marx
     name: Karl Marx
     born: 1818
@@ -796,6 +851,7 @@ people:
         title: Publishes The Communist Manifesto
       - startDate: 1883
         title: Died
+
   - id: mary-baker-eddy
     name: Mary Baker Eddy
     born: 1821
@@ -811,6 +867,7 @@ people:
         title: Founds the Church of Christ, Scientist in Boston
       - startDate: 1910
         title: Died
+
   - id: albert-einstein
     name: Albert Einstein
     born: 1879
@@ -825,18 +882,29 @@ people:
       - startDate: 1955
         title: Died
 events:
+
   - id: great-pyramid-giza
     title: Great Pyramid of Giza
     startDate: -2560
     startDateCertainty: circa
     url: https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza
     description: Monumental Egyptian architecture that served as a tomb and demonstrates ancient engineering marvels.
+
+  - id: sharkalisharri-babylon-tower-inscription
+    title: Sharkalisharri Inscription
+    imageUrl: https://upload.wikimedia.org/wikipedia/commons/0/00/Impression_of_an_Akkadian_cylinder_seal_with_inscription_The_Divine_Sharkalisharri_Prince_of_Akkad_Ibni-Sharrum_the_Scribe_his_servant.jpg
+    startDate: -2200
+    startDateCertainty: circa
+    url: https://en.wikipedia.org/wiki/Shar-Kali-Sharri
+    description: A text of Sharkalisharri, king of Agade (Accad) in patriarchal times, mentions his restoring a temple-tower at Babylon, implying that such a structure existed prior to his reign.
+
   - id: code-of-hammurabi
     title: Code of Hammurabi
     startDate: -1750
     startDateCertainty: circa
     url: https://en.wikipedia.org/wiki/Code_of_Hammurabi
     description: One of the oldest deciphered writings of significant length in the world, illustrating early codified law and justice.
+
   - id: vedas-composed
     title: Composition of the Vedas
     startDate: -1500
@@ -845,16 +913,19 @@ events:
     endDateCertainty: circa
     url: https://en.wikipedia.org/wiki/Vedas
     description: The four Vedas—Rigveda, Samaveda, Yajurveda, and Atharvaveda—were composed in ancient India, forming the oldest and most authoritative scriptures of Hinduism. They contain hymns, liturgical formulas, and philosophical speculation that became the foundation of all subsequent Hindu religious thought.
+
   - id: moabite-stone
     title: Moabite Stone
     startDate: -900
     startDateCertainty: circa
     description: Moabite Stone (Mesha Stele) mentions Jehovah's name.
+
   - id: miqneyaw-seal
     title: Miqneyaw Seal
     startDate: -800
     startDateCertainty: circa
     description: Jasper seal engraved with 'belonging to Miqneyaw, the servant of Jehovah'.
+
   - id: upanishads-composed
     title: Upanishads Composed
     startDate: -800
@@ -863,67 +934,80 @@ events:
     endDateCertainty: circa
     url: https://en.wikipedia.org/wiki/Upanishads
     description: The principal Upanishads were composed as philosophical appendices to the Vedas, introducing core Hindu metaphysical concepts including Brahman (universal spirit), Atman (individual soul), karma (moral causation), and moksha (liberation). They form the basis of Vedanta philosophy and continue to shape Hindu thought worldwide.
+
   - id: battle-of-marathon
     title: Battle of Marathon
     startDate: -490
     url: https://en.wikipedia.org/wiki/Battle_of_Marathon
     description: Key Greek victory over the Persian Empire that marked a turning point in the Greco-Persian Wars and preserved Greek culture.
+
   - id: first-buddhist-council
     title: First Buddhist Council
     startDate: -483
     startDateCertainty: circa
     url: https://en.wikipedia.org/wiki/First_Buddhist_council
     description: Held at Rajagaha shortly after the Buddha's death, the First Council assembled 500 senior monks to recite and codify his teachings (Dhamma) and monastic rules (Vinaya). This oral compilation became the foundation of the Pali Canon and preserved Buddhist doctrine for future generations.
+
   - id: battle-of-thermopylae
     title: Battle of Thermopylae
     startDate: -480
     url: https://en.wikipedia.org/wiki/Battle_of_Thermopylae
     description: Famous stand of the 300 Spartans that became a symbol of courage against overwhelming odds.
+
   - id: peloponnesian-war
     title: Peloponnesian War
     startDate: -431
     endDate: -404
     description: Ancient Greek war fought by the Delian League led by Athens against the Peloponnesian League led by Sparta.
+
   - id: plague-of-athens
     title: Plague of Athens
     startDate: -430
     endDate: -426
     description: Devastating epidemic which hit the city-state of Athens in ancient Greece during the second year of the Peloponnesian War.
+
   - id: third-buddhist-council
     title: Third Buddhist Council
     startDate: -250
     startDateCertainty: circa
     url: https://en.wikipedia.org/wiki/Third_Buddhist_council
     description: Convened by Emperor Ashoka at Pataliputra, this council aimed to purify the sangha (monastic community) from schismatic elements and standardize the Theravada canon. It authorized a wave of Buddhist missions to Sri Lanka, Southeast Asia, Central Asia, and the Mediterranean world.
+
   - id: great-wall-of-china
     title: Great Wall of China
     startDate: -220
     startDateCertainty: circa
     url: https://en.wikipedia.org/wiki/Great_Wall_of_China
     description: Initiated by Qin Shi Huang to protect the Chinese states and empires against the raids and invasions of various nomadic groups.
+
   - id: destruction-of-pompeii
     title: Destruction of Pompeii
     startDate: 79
     url: https://en.wikipedia.org/wiki/Pompeii
     description: Eruption of Mount Vesuvius destroys Pompeii.
+
   - id: invention-paper
     title: Invention of Paper
     startDate: 105
     url: https://en.wikipedia.org/wiki/Papermaking
     description: Standard paper invented by Cai Lun in China.
+
   - id: clergy-class-emerges
     title: Clergy Class Emerges
     startDate: 110
+
   - id: first-council-of-nicaea
     title: First Council of Nicaea
     startDate: 325
     url: https://en.wikipedia.org/wiki/First_Council_of_Nicaea
     description: Addressed Arianism and established the Nicene Creed, significantly shaping the development of orthodox Christian theology.
+
   - id: fall-roman-empire
     title: Fall of Western Roman Empire
     startDate: 476
     url: https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire
     description: Deposition of Romulus Augustulus.
+
   - id: islamic-caliphates
     title: Islamic Caliphates
     startDate: 622
@@ -979,191 +1063,228 @@ events:
       - startDate: 1526
         title: Mughal Empire emerges
     url: https://en.wikipedia.org/wiki/Caliphate
+
   - id: invention-gunpowder
     title: Invention of Gunpowder
     startDate: 850
     startDateCertainty: guess
     url: https://en.wikipedia.org/wiki/Gunpowder
     description: Discovered by Chinese alchemists.
+
   - id: east-west-schism
     title: East-West Schism
     startDate: 1054
     url: https://en.wikipedia.org/wiki/East%E2%80%93West_Schism
     description: Division of Christianity into Eastern Orthodox and Catholic due to theological, political, and cultural differences.
+
   - id: the-crusades
     title: The Crusades
     startDate: 1096
     endDate: 1291
     url: https://en.wikipedia.org/wiki/Crusades
     description: A series of religious wars sanctioned by the Latin Church, aimed at recovering Jerusalem and the Holy Land from Muslim rule. The Crusades resulted in widespread violence against Muslims, Jews, and Eastern Christians alike, and left deep, lasting divisions between Christianity and Islam.
+
   - id: magna-carta
     title: Magna Carta
     startDate: 1215
     url: https://en.wikipedia.org/wiki/Magna_Carta
     description: Signed by King John.
+
   - id: black-death
     title: Black Death
     startDate: 1347
     endDate: 1351
     url: https://en.wikipedia.org/wiki/Black_Death
     description: Pandemic in Eurasia and North Africa.
+
   - id: invention-printing-press
     title: Printing Press
     startDate: 1440
     url: https://en.wikipedia.org/wiki/Printing_press
     description: Invented by Johannes Gutenberg.
+
   - id: fall-of-constantinople
     title: Fall of Constantinople
     startDate: 1453
     url: https://en.wikipedia.org/wiki/Fall_of_Constantinople
     description: Capture of the capital of the Byzantine Empire by the Ottoman Empire, marking the end of the Roman Empire and altering European trade routes.
+
   - id: publishing-95-theses
     title: Publishing of the 95 Theses
     startDate: 1517
     url: https://en.wikipedia.org/wiki/Ninety-five_Theses
     description: Catalyst for the Protestant Reformation by Martin Luther, challenging the Catholic Church's practices and sparking religious transformation across Europe.
+
   - id: council-of-trent
     title: Council of Trent
     startDate: 1545
     endDate: 1563
     url: https://en.wikipedia.org/wiki/Council_of_Trent
     description: The 19th ecumenical council of the Roman Catholic Church, convened in response to the Protestant Reformation. It reaffirmed traditional Catholic dogmas on Scripture, tradition, and the seven sacraments, launched the Counter-Reformation, and significantly shaped modern Roman Catholicism.
+
   - id: invention-telescope
     title: Telescope
     startDate: 1608
     url: https://en.wikipedia.org/wiki/History_of_the_telescope
     description: First patent by Hans Lippershey.
+
   - id: invention-steam-engine
     title: Steam Engine (Watt)
     startDate: 1765
     url: https://en.wikipedia.org/wiki/Steam_engine
     description: James Watt invents separate condenser, vastly improving efficiency.
+
   - id: french-revolution
     title: French Revolution Starts
     startDate: 1789
     url: https://en.wikipedia.org/wiki/French_Revolution
     description: Storming of the Bastille marked the beginning of a period of radical political and societal change in France that inspired democratic movements globally.
+
   - id: napoleonic-wars
     title: Napoleonic Wars
     startDate: 1803
     endDate: 1815
     url: https://en.wikipedia.org/wiki/Napoleonic_Wars
+
   - id: invention-photography
     title: First Photograph
     startDate: 1826
     url: https://en.wikipedia.org/wiki/History_of_photography
     description: Taken by Joseph Nicéphore Niépce.
+
   - id: invention-telegraph
     title: Electric Telegraph
     startDate: 1837
     url: https://en.wikipedia.org/wiki/Electrical_telegraph
     description: Patented by Samuel Morse and others.
+
   - id: origin-of-species
     title: Publication of On the Origin of Species
     startDate: 1859
     url: https://en.wikipedia.org/wiki/On_the_Origin_of_Species
     description: Charles Darwin's foundation of evolutionary biology, which fundamentally changed the scientific understanding of life on Earth.
+
   - id: us-civil-war
     title: American Civil War
     startDate: 1861
     endDate: 1865
     url: https://en.wikipedia.org/wiki/American_Civil_War
+
   - id: state-shinto
     title: State Shinto Established
     startDate: 1868
     url: https://en.wikipedia.org/wiki/State_Shinto
     description: Following the Meiji Restoration, the Japanese government elevated Shinto to a state ideology, separating it from Buddhism, promoting emperor worship as a national religion, and enshrining a network of state shrines. State Shinto shaped Japanese national identity until it was officially disestablished in 1945 after World War II.
+
   - id: invention-telephone
     title: Telephone
     startDate: 1876
     url: https://en.wikipedia.org/wiki/Invention_of_the_telephone
     description: Patented by Alexander Graham Bell.
+
   - id: invention-lightbulb
     title: Light Bulb
     startDate: 1879
     url: https://en.wikipedia.org/wiki/Incandescent_light_bulb
     description: Thomas Edison demonstrates first practical incandescent bulb.
+
   - id: invention-automobile
     title: Automobile
     startDate: 1885
     url: https://en.wikipedia.org/wiki/Car
     description: Karl Benz patents the first gasoline-powered car.
+
   - id: wright-brothers
     title: Wright Brothers First Flight
     startDate: 1903
     url: https://en.wikipedia.org/wiki/Wright_brothers
+
   - id: ww1
     title: World War I
     startDate: 1914
     endDate: 1918
     url: https://en.wikipedia.org/wiki/World_War_I
+
   - id: russian-revolution
     title: Russian Revolution
     startDate: 1917
     url: https://en.wikipedia.org/wiki/Russian_Revolution
     description: October Revolution establishing the Soviet state, leading to the rise of the Soviet Union as a global superpower.
+
   - id: discovery-penicillin
     title: Penicillin Discovered
     startDate: 1928
     url: https://en.wikipedia.org/wiki/Penicillin
     description: Discovered by Alexander Fleming.
+
   - id: ww2
     title: World War II
     startDate: 1939
     endDate: 1945
     url: https://en.wikipedia.org/wiki/World_War_II
+
   - id: holocaust
     title: The Holocaust
     startDate: 1941
     endDate: 1945
     url: https://en.wikipedia.org/wiki/The_Holocaust
     description: Systematic, state-sponsored genocide of European Jews during WWII, fundamentally changing global human rights perspectives.
+
   - id: cold-war
     title: Cold War Era
     startDate: 1947
     endDate: 1991
     url: https://en.wikipedia.org/wiki/Cold_War
     description: Geopolitical tension between the Soviet Union and the USA that dominated international affairs for decades.
+
   - id: partition-of-india
     title: Partition of India
     startDate: 1947
     url: https://en.wikipedia.org/wiki/Partition_of_India
     description: Independence from British rule and creation of India and Pakistan, leading to massive demographic changes and lasting political tensions in South Asia.
+
   - id: invention-transistor
     title: Transistor
     startDate: 1947
     url: https://en.wikipedia.org/wiki/Transistor
     description: Invented at Bell Labs, revolutionizing electronics.
+
   - id: second-vatican-council
     title: Second Vatican Council
     startDate: 1962
     endDate: 1965
     url: https://en.wikipedia.org/wiki/Second_Vatican_Council
     description: Convened by Pope John XXIII to renew the Catholic Church's relationship with the modern world, Vatican II updated liturgy (introducing Mass in vernacular languages), promoted ecumenism with other Christian denominations, and revised the Church's stance toward Judaism and other religions.
+
   - id: moon-landing
     title: Moon Landing
     startDate: 1969
     url: https://en.wikipedia.org/wiki/Apollo_11
     description: Apollo 11 lands on the moon.
+
   - id: invention-arpanet
     title: ARPANET (Early Internet)
     startDate: 1969
     url: https://en.wikipedia.org/wiki/ARPANET
     description: First packet-switching network precursors to the Internet.
+
   - id: invention-pc
     title: Personal Computer Revolution
     startDate: 1975
     url: https://en.wikipedia.org/wiki/History_of_personal_computers
     description: Altair 8800 released, sparking the PC era.
+
   - id: berlin-wall
     title: Fall of Berlin Wall
     startDate: 1989
     url: https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall
+
   - id: collapse-of-soviet-union
     title: Collapse of the Soviet Union
     startDate: 1991
     url: https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union
     description: End of the Cold War and the dissolution of the Soviet state into 15 independent republics.
+
   - id: invention-smartphone
     title: Modern Smartphone (iPhone)
     startDate: 2007
