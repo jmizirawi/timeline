@@ -5076,85 +5076,146 @@ people:
         startDateCertainty: guess
         title: Jeremiah Born
         location: Anathoth, Judah
-        description: "Born into a priestly family in the territory of Benjamin. Date Reasoning: Commissioned in 647 B.C.E. as a young man; 672 B.C.E. is an estimate based on him being in his mid-20s at the time of his call."
+        description: "Born into a priestly family in the territory of Benjamin, Jeremiah spent his early years in the priestly city of Anathoth. His priestly heritage would later deeply influence his intimate knowledge of the Law and temple procedures. Date Reasoning: Commissioned in 647 B.C.E. as a young man; 672 B.C.E. is an estimate based on him being in his mid-20s at the time of his call."
         url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=a%20priest%20of%20Anathoth%2C%20a%20city%20of%20the%20priests"
       - startDate: -647
         startDateCertainty: exact
         title: Commissioned as Prophet (Jer 1:1-5)
         location: Anathoth, Judah
-        description: "Jehovah calls Jeremiah in the 13th year of Josiah's reign. Date Reasoning: Explicitly dated to 647 B.C.E. in the biblical record."
+        description: "Jehovah commissions Jeremiah in the 13th year of Josiah's reign to declare divine judgments. Though Jeremiah initially objects, claiming he is only a youth, Jehovah reassures him of His protective presence. Date Reasoning: Explicitly dated to 647 B.C.E. in the biblical record."
         url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=Commissioned%20as%20Prophet.%20Jeremiah%20was%20called%20to%20be%20a%20prophet%20when%20a%20young%20man%2C%20in%20647%C2%A0B.C.E."
         imageUrl: https://cms-imgp.jw-cdn.org/img/p/202026165/univ/art/202026165_univ_cnt_1_xl.jpg
+      - startDate: -628
+        startDateCertainty: exact
+        title: Seized in the Temple Courtyard (Jer 26:8-11)
+        location: Jerusalem
+        description: "While preaching in the temple courtyard at the beginning of Jehoiakim's reign, Jeremiah is seized by a hostile crowd of priests, false prophets, and people declaring he must die. He is brought to trial before the princes of Judah, who ultimately recognize his divine mandate and release him. Date Reasoning: Occurred in the beginning of Jehoiakim's reign (628 B.C.E.)."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=conspire%20to%20put%20Jeremiah%20to%20death"
+        imageUrl: https://wol.jw.org/en/wol/mp/r1/lp-e/jr/2010/11
       - startDate: -625
         startDateCertainty: exact
         title: Writes the First Scroll (Jer 36:1-32)
         location: Jerusalem
-        description: "Jehovah commands Jeremiah to write his prophecies in a scroll during the 4th year of Jehoiakim. Date Reasoning: Correspond to 625 B.C.E."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=researcher%20and%20a%20historian%20as%20well%20as%20a%20prophet"
+        description: "Jehovah commands Jeremiah to record all the prophecies spoken since the days of Josiah in a scroll. Jeremiah dictates the words to his secretary Baruch, who is instructed to read the scroll aloud to the people in the temple. Date Reasoning: Correspond to 625 B.C.E."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=write%20down%20all%20the%20words"
+      - startDate: -625
+        startDateCertainty: exact
+        title: Message to Distressed Baruch (Jer 45:1-5)
+        location: Jerusalem
+        description: "Baruch, Jeremiah's secretary, becomes distressed and spiritually exhausted while recording Jeremiah's repeated prophecies of doom. Through Jeremiah, Jehovah counsels Baruch to stop seeking great things for himself and promises that his life will be spared during the coming calamity. Date Reasoning: Explicitly dated to the fourth year of Jehoiakim (625 B.C.E.)."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=Baruch%E2%80%99s%20lot"
         imageUrl: https://wol.jw.org/en/wol/mp/r1/lp-e/jr/2010/40
+      - startDate: -624
+        startDateCertainty: exact
+        title: Jeremiah Rewrites the Scroll (Jer 36:27-32)
+        location: Jerusalem
+        description: "After King Jehoiakim burns the original scroll containing Jeremiah's prophecies, Jehovah protects Jeremiah and Baruch from arrest. Jehovah then commands Jeremiah to rewrite a duplicate scroll, adding even more severe judgments against Jehoiakim and Judah. Date Reasoning: Occurred in the fifth year of Jehoiakim (624 B.C.E.)."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=duplicate%20roll"
+      - startDate: -620
+        startDateCertainty: guess
+        title: Jehovah's Promise to the Rechabites (Jer 35:1-19)
+        location: Jerusalem
+        description: "When the Rechabites take refuge in Jerusalem from the Babylonian armies, they steadfastly refuse Jeremiah's offer of wine in obedience to their forefather Jonadab's 250-year-old command. This faithful course contrasts sharply with Judah's rebellion, earning them Jehovah's promise that Jonadab's line will never end. Date Reasoning: Placed during the latter part of Jehoiakim's reign when Babylonian forces first approached Judah (c. 620 B.C.E.)."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=Jehovah%E2%80%99s%20promise%20to%20Rechab"
+        imageUrl: https://wol.jw.org/en/wol/mp/r1/lp-e/jr/2010/54
       - startDate: -617
         startDateCertainty: guess
         title: Incident of the Ruined Belt (Jer 13:1-11)
         location: Euphrates River
-        description: "A dramatic illustration of Judah's spiritual decay. Date Reasoning: Occurred during his long ministry, estimated around 617 B.C.E."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=illustration%20of%20the%20potter%20...%20and%20the%20incident%20of%20the%20ruined%20belt"
-        imageUrl: https://wol.jw.org/en/wol/mp/r1/lp-e/jr/2010/36
+        description: "At Jehovah's command, Jeremiah hides a new linen belt in a cleft of a crag by the Euphrates River. Returning much later, he finds the belt decayed and completely useless, dynamically illustrating how Jehovah would ruin the pride of Judah. Date Reasoning: Occurred during his long ministry, estimated around 617 B.C.E."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=the%20incident%20of%20the%20ruined%20belt"
+        imageUrl: https://cms-imgp.jw-cdn.org/img/p/202026241/univ/art/202026241_univ_cnt_1_xl.jpg
+      - startDate: -617
+        startDateCertainty: exact
+        title: Vision of the Two Baskets of Figs (Jer 24:1-10)
+        location: Jerusalem
+        description: "Jeremiah is shown a vision of two baskets of figs placed before the temple of Jehovah. The basket of very good figs represents the faithful exiles in Babylon whom God will restore, while the very bad figs represent the unfaithful King Zedekiah and his remnant who will be destroyed. Date Reasoning: Occurred right after Jehoiachin and others were taken into Babylonian exile (617 B.C.E.)."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=Two%20baskets%20of%20figs"
+        imageUrl: https://cms-imgp.jw-cdn.org/img/p/202026246/univ/art/202026246_univ_cnt_1_xl.jpg
       - startDate: -614
         startDateCertainty: exact
         title: Writes Prophecy against Babylon (Jer 51:59-60)
         location: Babylon
-        description: "Jeremiah sends a scroll containng Babylon's doom to be read and thrown into the Euphrates. Date Reasoning: Occurred in the 4th year of Zedekiah (614 B.C.E.)."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=gave%20it%20to%20Seraiah%20in%20the%204th%20year%20of%20Zedekiah"
+        description: "Jeremiah writes a scroll detailing the complete doom of Babylon and gives it to Seraiah to take to Babylon. Seraiah is instructed to read the prophecies aloud, tie a stone to the scroll, and pitch it into the Euphrates to symbolize Babylon sinking never to rise again. Date Reasoning: Occurred in the 4th year of Zedekiah (614 B.C.E.)."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=Jeremiah%20commands%20Seraiah"
+      - startDate: -614
+        startDateCertainty: exact
+        title: Breaking of the Yoke (Jer 28:1-17)
+        location: Jerusalem
+        description: "The false prophet Hananiah publicly opposes Jeremiah, breaking the wooden yoke from his neck and falsely prophesying that Jehovah will break Babylon's yoke within two years. In response, Jeremiah is commanded to declare that the wooden yoke will be replaced by an iron yoke, and prophesies Hananiah's death that same year. Date Reasoning: Explicitly dated to the 4th year of Zedekiah (614 B.C.E.)."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=yoke%20of%20Babylon%20will%20be%20broken"
+        imageUrl: https://wol.jw.org/en/wol/mp/r1/lp-e/jr/2010/110
       - startDate: -609
         startDateCertainty: guess
         title: Visit to the Potter's House (Jer 18:1-11)
         location: Jerusalem
-        description: "Jeremiah observes a potter to learn about Jehovah's authority to mold nations. Date Reasoning: Likely occurred shortly before Jerusalem's final siege."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=visit%20to%20the%20house%20of%20the%20potter"
+        description: "Jehovah sends Jeremiah to a potter's house to observe him molding clay on his wheels. This serves as a powerful visual lesson illustrating Jehovah's supreme authority to mold or dismantle nations according to their response to His warnings. Date Reasoning: Likely occurred shortly before Jerusalem's final siege."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=The%20potter%20and%20the%20clay"
+        imageUrl: https://wol.jw.org/en/wol/mp/r1/lp-e/w16/2016/452
       - startDate: -609
         startDateCertainty: guess
         title: Breaking the Flask (Jer 19:1-11)
         location: Valley of Hinnom
-        description: "Jeremiah smashes a flask as a symbol of Jerusalem's destruction. Date Reasoning: Illustrates the impending judgment near the end of the kingdom."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=broke%20a%20flask%20before%20the%20older%20men%20of%20Jerusalem"
+        description: "Jeremiah takes the older men and priests to the Valley of Hinnom and smashes an earthenware flask in their sight. This dramatic action symbolizes how Jehovah will shatter Jerusalem and its people beyond repair because of their persistent idolatry. Date Reasoning: Illustrates the impending judgment near the end of the kingdom."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=break%20the%20flask%20in%20symbol"
         imageUrl: https://cms-imgp.jw-cdn.org/img/p/1102016067/univ/art/1102016067_univ_lsr_lg.jpg
+      - startDate: -609
+        startDateCertainty: guess
+        title: Put in the Stocks by Pashhur (Jer 20:1-18)
+        location: Jerusalem
+        description: "After being put in stocks overnight by temple commissioner Pashhur, Jeremiah prophesies Pashhur's captivity and death in Babylon. Despite deep discouragement, he cannot quit because Jehovah's word is like a burning fire shut up in his bones, compelling him to speak. Date Reasoning: Immediately followed his breaking of the flask in 609 B.C.E."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=No%20quitting%20under%20persecution"
+        imageUrl: https://wol.jw.org/en/wol/mp/r1/lp-e/jr/2010/58
       - startDate: -608
         startDateCertainty: guess
         title: Commanded not to marry (Jer 16:1-4)
         location: Jerusalem
-        description: "Jehovah forbids Jeremiah from marrying to serve as a warning of the coming deaths. Date Reasoning: A sign given as the end of the nation approached."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=commanded%20not%20to%20marry%3B%20this%20served%20as%20a%20warning"
+        description: "Jehovah forbids Jeremiah from marrying or fathering children in Jerusalem. This serves as a stark prophetic warning of the agonizing deaths awaiting the families of Judah when the nation is destroyed. Date Reasoning: A sign given as the end of the nation approached."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=commanded%20not%20to%20marry"
       - startDate: -608
         startDateCertainty: exact
         title: Purchase of Field (Jer 32:8-15)
         location: Jerusalem
-        description: "Jeremiah buys a field while imprisoned to show faith in future restoration. Date Reasoning: Explicitly dated to the 10th year of Zedekiah (608 B.C.E.)."
+        description: "While confined in the Courtyard of the Guard during the siege of Jerusalem, Jeremiah purchases a field in his hometown of Anathoth. This legal transaction serves as a divine guarantee that fields will once again be bought and sold in the land after the exile. Date Reasoning: Explicitly dated to the 10th year of Zedekiah (608 B.C.E.)."
         url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=repurchased%20a%20field%20from%20his%20paternal%20uncle%E2%80%99s%20son"
+      - startDate: -607
+        startDateCertainty: guess
+        title: Thrown into the Cistern (Jer 38:1-6)
+        location: Jerusalem
+        description: "Hostile Judean princes accuse Jeremiah of subversion and throw him into the muddy, waterless cistern of Malchijah in the Courtyard of the Guard. He is left to sink in the mire and starve to death for preaching surrender to the Chaldeans. Date Reasoning: Occurred during the final Babylonian siege prior to the city's fall in 607 B.C.E."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=throw%20him%20into%20a%20miry%20cistern"
+      - startDate: -607
+        startDateCertainty: guess
+        title: Rescued by Ebed-Melech (Jer 38:7-13)
+        location: Jerusalem
+        description: "Ebed-melech, a Cushite court official, courageously intercedes with King Zedekiah to rescue Jeremiah. Using ropes and rags under Jeremiah's armpits, he extracts the prophet from the cistern. Date Reasoning: Occurred immediately after Jeremiah's imprisonment in the cistern in 607 B.C.E."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ebed-melech/"
+        imageUrl: https://cms-imgp.jw-cdn.org/img/p/2026480/univ/art/2026480_univ_lsr_md.jpg
       - startDate: -607
         startDateCertainty: exact
         title: Fall of Jerusalem (Jer 39:1-8)
         location: Jerusalem
-        description: "Jeremiah witnesses the destruction of the city and is released by the Babylonians. Date Reasoning: Bible record and secular history confirm 607 B.C.E."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=After%20his%20release%20by%20Nebuzaradan"
+        description: "Jeremiah witnesses the tragic fall of Jerusalem and the burning of the temple by the Babylonian army. Released from chains by command of Nebuchadnezzar, he is treated kindly and permitted to choose where to reside. Date Reasoning: Bible record and secular history confirm 607 B.C.E."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=Jerusalem%E2%80%99s%20last%20days"
         imageUrl: https://wol.jw.org/en/wol/mp/r1/lp-e/jr/2010/97
       - startDate: -607
         startDateCertainty: exact
         title: Writes Lamentations
         location: Jerusalem
-        description: "Jeremiah composes his poetic expression of grief over Jerusalem's desolation. Date Reasoning: Written immediately after the city's fall in 607 B.C.E."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=fall%20of%20Jerusalem%2C%20Jeremiah%20wrote%20the%20book%20of%20Lamentations"
+        description: "Jeremiah composes five acrostic poems expressing deep grief over the desolation of Jerusalem and the temple. This book captures his profound sorrow while maintaining absolute trust in Jehovah's mercy and future restoration. Date Reasoning: Written immediately after the city's fall in 607 B.C.E."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-25-Lamentations/"
       - startDate: -607
         startDateCertainty: guess
         title: Taken to Egypt (Jer 43:1-7)
         location: Tahpanhes, Egypt
-        description: "The Jewish remnant forcibly takes Jeremiah to Egypt against Jehovah's warning. Date Reasoning: Occurred shortly after the city's destruction in 607 B.C.E."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=In%20Tahpanhes%2C%20Egypt%2C%20he%20hid%20large%20stones"
+        description: "Following the assassination of Gedaliah, the fearful Jewish remnant decides to flee to Egypt. Despite Jeremiah's clear warnings from Jehovah to remain in Judah, they forcibly take both him and Baruch with them to Tahpanhes. Date Reasoning: Occurred shortly after the city's destruction in 607 B.C.E."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=Tahpanhes%2C%20Egypt%2C%20he%20hid%20large%20stones"
       - startDate: -580
         startDateCertainty: guess
-        title: Finalizes Book of Jeremiah
+        title: Finalizes Books of Jeremiah, 1 Kings, and 2 Kings
         location: Egypt
-        description: "Completes the historical and prophetic record of his ministry. Date Reasoning: Jeremiah and the books of Kings were completed around 580 B.C.E."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/jeremiah/#:~:text=books%20of%20First%20and%20Second%20Kings"
+        description: "From exile in Egypt, Jeremiah completes compiling the historical books of 1 and 2 Kings and finishes recording his prophetic book. His long, faithful ministry of over 67 years concludes with these vital scriptural records. Date Reasoning: Jeremiah and the books of Kings were completed around 580 B.C.E."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/Bible-Book-Number-24-Jeremiah/#:~:text=His%20book%20was%20completed%20in%20580%20B.C.E."
     died: -580
     diedCertainty: guess
 
