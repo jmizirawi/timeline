@@ -1,6 +1,6 @@
 # Project Context
 You are working on a **Biblical History Timeline Application**.
-- **Tech Stack**: Vue 3 (Composition API), Vite, TypeScript, Tailwind CSS, Pinia.
+- **Tech Stack**: Vue 3 (Composition API), Vite, TypeScript, Pinia.
 - **Data Source**: Historical data is stored in YAML files within `src/data/` (`biblical.yml`, `secular.yml`, `theocratic.yml`).
 
 # Coding Standards
@@ -8,25 +8,51 @@ You are working on a **Biblical History Timeline Application**.
 ## Vue & TypeScript
 - Use `<script setup lang="ts">` for all Vue components.
 - Ensure strict typing. Import types from `src/types.ts` or `src/data/chronology.ts`.
-- Prefer **Tailwind CSS** for styling. Use SCSS only when complex custom styling is required.
 
 ## Data Management (YAML)
 - **File Structure**: Maintain the existing structure of `people` and `events` arrays.
+- **Entry Spacing**: Each entry in `people` and `events` arrays MUST be separated by a single blank line. Never write two entries back-to-back without a blank line between them.
 - **Date Convention**: All BCE dates must be **negative integers** (e.g., 1000 B.C.E. = `-1000`).
+- **Verification**: NEVER add the field `verified: true`. This field is reserved for manual verification confirmation only.
 - **Fields**:
   - `id`: Unique string identifier (kebab-case).
   - `name`: Display name.
   - `description`: Detailed biography or event description.
-  - `url`: Source URL. For biblical or theocratic data, always use `jw.org` or `wol.jw.org`. For secular data, prefer `wikipedia.org`.
+  - `url`: Source URL. 
+    - **Primary Sources**: Data for ALL fields (names, dates, descriptions) MUST be sourced from *Insight on the Scriptures* (`https://www.jw.org/en/library/books/Insight-on-the-Scriptures/`) or *All Scripture Is Inspired of God and Beneficial* (`https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/`).
+    - **Secondary Sources**: Other `jw.org` or `wol.jw.org` articles are acceptable ONLY if information is not found in primary sources.
+    - **Precedence**: If discrepancies exist, *Insight on the Scriptures* takes precedence.
+    - **Secular Data**: For secular data only, prefer `wikipedia.org`.
   - `born` / `died`: Integers (negative for BCE).
   - `lifeEvents`: Array of objects with:
     - `startDate`: Integer (negative for BCE).
     - `title`: Short summary.
-    - `description`: Detailed account of the event. **CRITICAL REQUIREMENT**: For every `startDate`, you MUST explicitly explain the **basis** for the date. Do not just say "Date estimated." Explain the specific synchronism, age assumption, or bible verse sequence used to derive the number (e.g., "Date Reasoning: Synchronized with the 15th year of Amaziah per 2 Ki 14:23").
+    - `description`: Detailed account of the event. **CRITICAL REQUIREMENT**: Ensure the event description and date basis are sourced from *Insight on the Scriptures* or *All Scripture Is Inspired of God and Beneficial*. For every `startDate`, you MUST explicitly explain the **basis** for the date. Do not just say "Date estimated." Explain the specific synchronism, age assumption, or bible verse sequence used to derive the number (e.g., "Date Reasoning: Synchronized with the 15th year of Amaziah per 2 Ki 14:23").
     - `location`: (Optional) Geographic location.
-    - `url`: (Optional) Specific source for the event. For biblical or theocratic data, always use `jw.org` or `wol.jw.org`. For secular data, prefer `wikipedia.org`. **MANDATORY**: You MUST use a "Link to Highlight" (Text Fragment) URL (e.g., `#:~:text=...`) that points to the specific text proof for the event. If the text mentions a time period (e.g., "In the 37th year of Joash"), HIGHLIGHT THAT specific text to justify your date. 
+    - `url`: (Optional) Specific source for the event. For biblical or theocratic data, always use `jw.org` or `wol.jw.org`. For secular data, prefer `wikipedia.org`. **MANDATORY**: You MUST use a "Link to Highlight" (Text Fragment) URL (e.g., `#:~:text=...`) that points to the specific text that provides a basis for the date. If the text mentions a time period (e.g., "In the 37th year of Joash"), HIGHLIGHT THAT specific text to justify your date. 
 
 # Workflow Instructions
 1.  **Verify Modifications**: After ANY edit to a `.yml` file, you MUST run `npm run build` to ensure the YAML is valid and parsable. If the build fails, fix the YAML syntax immediately.
 2.  **Preserve Formatting**: Do not alter the indentation style of the existing YAML files.
 3.  **Date Reasoning**: When adding dates that are estimates or calculated, explicitly state the reasoning in the `description` field.
+
+# Biblical Data Enhancement Protocol
+When asked to "enhance" data for a biblical figure, follow this strict protocol:
+1.  **Source Retrieval**: Retrieve information EXCLUSIVELY from *Insight on the Scriptures* or *All Scripture Is Inspired of God and Beneficial* on `jw.org`.
+2.  **Description**:
+    -   Write a 2-4 sentence summary based on the *Insight* article.
+    -   Ensure it captures key biographical details and spiritual significance.
+3.  **URL**: Add the direct URL to the *Insight* article without a text fragment.
+4.  **Dates**:
+    -   Confirm the `born` date is correct based on the source.
+    -   If the date is estimated or uncertain, add `bornDateCertainty: "guess"` (or appropriate value).
+    -   Always include a `died` date
+    -   If the date is estimated or uncertain, add `diedDateCertainty: "guess"` (or appropriate value).
+5.  **Life Events**:
+    -   **Enhance**: Enhance existing `lifeEvents` against the source. Do not remove any existing life events.
+    -   **Add Missing**: Identify and add any significant missing life events found in the source.
+    -   **Title**: Add a `title` field for EACH life event. Include a scripture reference at the end of the title. Follow the format of the existing `lifeEvents`.
+    -   **Locations**: Add a `location` field for EACH life event where the location is known or can be reasonably inferred from the source.
+    -   **Descriptions**: Update event descriptions to be detailed and source-backed **REQUIRED**: Explicitly explain the **basis** for the date. Do not just say "Date estimated." Explain the specific synchronism, age assumption, or bible verse sequence used to derive the number (e.g., "Date Reasoning: Synchronized with the 15th year of Amaziah per 2 Ki 14:23").
+    -   **URL**: Ensure EVERY life event has a specific text fragment URL (`#:~:text=`) that points to the specific text that provides a basis for the description and date. If the text mentions a time period (e.g., "In the 37th year of Joash"), HIGHLIGHT THAT specific text to justify your date. 
+    -   **imageURL**: Do not remove the imageURL field. It is used to display a picture of the life event from jw.org.
