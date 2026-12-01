@@ -2370,6 +2370,106 @@ people:
     died: -1177
     diedCertainty: guess
 
+  - id: jephthah
+    name: Jephthah
+    url: https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/
+    description: >-
+      Judge of Israel of the tribe of Manasseh; son of Gilead by a woman who had been a prostitute. Driven out by his half brothers, he lived in the land of Tob until the men of Gilead made him their head to fight Ammon. Before battle he made a vow to Jehovah, which he kept by devoting his only child, his daughter, to sanctuary service. He judged Israel six years and is listed among the faithful "cloud of witnesses" at Hebrews 11:32.
+    born: -1213
+    bornCertainty: guess
+    lifeEvents:
+      - startDate: -1213
+        startDateCertainty: guess
+        title: Jephthah born (Judg 11:1)
+        description: "Son of Gilead; his mother had been 'a prostitute woman,' but he was a legitimate son of Gilead's household. Date Reasoning: ~1213 B.C.E., assuming he was about 40 years old when his judgeship began around 1173 B.C.E."
+        location: Gilead
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=The%20mother%20of%20Jephthah%20was%20%E2%80%9Ca%20prostitute%20woman%2C%E2%80%9D"
+      - startDate: -1180
+        startDateCertainty: guess
+        title: Driven Out to Tob (Judg 11:2, 3)
+        description: "His half brothers by Gilead's primary wife drove him out so he would have no share in the inheritance, and he took up dwelling in the land of Tob. There 'idle men,' made idle by Ammonite harassment, put themselves under his command. Date Reasoning: ~1180 B.C.E., some years before the elders of Gilead summoned him in ~1173 B.C.E.; the text gives no exact interval."
+        location: Land of Tob
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=he%20took%20up%20dwelling%20in%20the%20land%20of%20Tob"
+      - startDate: -1173
+        startDateCertainty: circa
+        title: Made Head of Gilead (Judg 11:4-11)
+        description: "With Ammon threatening war, the men of Gilead went to Jephthah and asked him to lead them. He agreed on condition that he remain their head if Jehovah gave him victory, and the covenant was concluded before Jehovah in Mizpah. Date Reasoning: Insight states that Jephthah's 'three hundred years' (Jg 11:26), counted from Israel's conquest east of the Jordan in 1473 B.C.E., would place the start of his six-year judgeship around 1173 B.C.E."
+        location: Mizpah
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=would%20seem%20to%20place%20the%20start%20of%20his%20six%2Dyear%20judgeship%20around"
+      - startDate: -1173
+        startDateCertainty: circa
+        title: Message to King of Ammon (Judg 11:12-28)
+        description: "Sends a message to the king of Ammon, rebutting Ammon's claim to the land by showing that Israel had not taken it from Ammon, that Jehovah had given it to Israel, and that Ammon had not disputed Israel's occupation for 300 years. Date Reasoning: ~1173 B.C.E., at the outset of his judgeship per Jg 11:26."
+        location: Gilead
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=He%20sent%20a%20message%20to%20the%20king%20of%20Ammon"
+      - startDate: -1173
+        startDateCertainty: circa
+        title: Jephthah's Vow (Judg 11:29-31)
+        description: "With Jehovah's spirit upon him, he vows that whoever comes out of his house to meet him on his victorious return will become Jehovah's, offered up as a burnt offering. Insight explains that he had in mind a person devoted to exclusive service at the sanctuary, not a literal human sacrifice, which would violate God's law. Date Reasoning: ~1173 B.C.E., just before the battle with Ammon."
+        location: Mizpah
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=Jephthah%20made%20a%20vow%2C%20demonstrating%20his%20wholehearted%20desire%20for%20Jehovah%E2%80%99s%20direction"
+      - startDate: -1173
+        startDateCertainty: circa
+        title: Victory over Ammon (Judg 11:32, 33)
+        description: "Jehovah heard his vow, and the Ammonites were subdued before Israel. Date Reasoning: ~1173 B.C.E., beginning of his judgeship per Jg 11:26."
+        location: Aroer to Minnith
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=and%20the%20Ammonites%20were%20subdued"
+      - startDate: -1173
+        startDateCertainty: circa
+        title: Fulfills Vow (Judg 11:34-40)
+        description: "His daughter, his only child, is the first to come out to meet him. Despite the personal cost, since he would have no descendants to carry on his name, he keeps his vow and devotes her to Jehovah's service. Date Reasoning: ~1173 B.C.E., on his return from defeating Ammon."
+        location: Mizpah
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=for%20he%20had%20no%20other%20child"
+      - startDate: -1172
+        startDateCertainty: guess
+        title: War with Ephraim (Judg 12:1-6)
+        description: "The Ephraimites complain that he did not call them to the fight and threaten to burn his house over him. Gilead defeats them, and at the Jordan fords those unable to say 'Shibboleth' are identified; 42,000 Ephraimites lose their lives. Date Reasoning: ~1172 B.C.E., shortly after the Ammonite victory early in his six-year judgeship."
+        location: Fords of the Jordan
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=they%20threatened%20to%20burn%20Jephthah%E2%80%99s%20house%20over%20him"
+      - startDate: -1167
+        startDateCertainty: circa
+        title: Death (Judg 12:7)
+        description: "Dies after judging Israel six years and is buried in one of the cities of Gilead. Date Reasoning: ~1167 B.C.E., six years (Jg 12:7) after his judgeship began around 1173 B.C.E."
+        location: Gilead
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=would%20seem%20to%20place%20the%20start%20of%20his%20six%2Dyear%20judgeship%20around"
+    died: -1167
+    diedCertainty: circa
+
+  - id: jephthahs-daughter
+    name: Jephthah's Daughter
+    url: https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/
+    description: >-
+      Only child of Judge Jephthah. When she came out to meet her father after his victory over Ammon, she became the subject of his vow and was devoted to exclusive service at Jehovah's sanctuary. She wept, not over her death, but over her virginity, since she would never marry or bear children. Her companions visited her from year to year to commend her.
+    born: -1190
+    bornCertainty: guess
+    lifeEvents:
+      - startDate: -1190
+        startDateCertainty: guess
+        title: Jephthah's daughter born (Judg 11:34)
+        description: "Born as the only child of Jephthah. Date Reasoning: ~1190 B.C.E., assuming she was a young unmarried woman of about 17 when her father returned victorious around 1173 B.C.E."
+        location: Land of Tob
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=for%20he%20had%20no%20other%20child"
+      - startDate: -1173
+        startDateCertainty: circa
+        title: Meets Victorious Father (Judg 11:34-36)
+        description: "Comes out of the house to meet her father with tambourine playing and dancing, becoming the subject of his vow. She urges him to do as he had vowed to Jehovah. Date Reasoning: ~1173 B.C.E., on Jephthah's return from defeating Ammon at the start of his judgeship (Jg 11:26)."
+        location: Mizpah
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=for%20he%20had%20no%20other%20child"
+      - startDate: -1173
+        startDateCertainty: circa
+        title: Bewails Her Virginity (Judg 11:37-39)
+        description: "Granted two months to go with her companions on the mountains and weep over her virginity. She wept, not over her death, but because she would never marry and bear children. Afterward she was devoted to sanctuary service as her father had vowed. Date Reasoning: ~1173 B.C.E., immediately after the vow was made known."
+        location: Mountains of Gilead
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=She%20wept%2C%20not%20over%20her%20death%2C%20but%20over%20her"
+      - startDate: -1172
+        startDateCertainty: guess
+        title: Visited Yearly (Judg 11:40)
+        description: "Her companions visit her 'from year to year' to commend her for her devoted service. Date Reasoning: ~1172 B.C.E. onward, beginning the year after her dedication."
+        location: Shiloh
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jephthah/#:~:text=was%20visited%20%E2%80%9Cfrom%20year%20to%20year%E2%80%9D%20by%20her%20companions"
+    died: -1120
+    diedCertainty: guess
+
   - id: naomi
     name: Naomi
     url: https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Naomi/
