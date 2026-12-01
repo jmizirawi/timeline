@@ -2061,6 +2061,7 @@ people:
 
   - id: ruth
     name: Ruth
+    gender: female
     url: https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Ruth/
     description: >-
       Moabitess who married Mahlon and later Boaz. Known for her loyal love to Naomi and Jehovah. Ancestress of David and Jesus.
@@ -2511,6 +2512,7 @@ people:
 
   - id: boaz
     name: Boaz
+    gender: male
     url: https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Boaz/
     description: >-
       Wealthy landowner of Bethlehem. Son of Salmon and Rahab. Devout worshiper of Jehovah who married Ruth.
@@ -2596,6 +2598,7 @@ people:
 
   - id: samuel
     name: Samuel
+    gender: male
     url: https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Samuel/
     description: >-
       Prominent prophet and judge. Son of Elkanah and Hannah. Dedicated to Jehovah's service as a Nazirite. Anointed Saul and David.
@@ -2647,6 +2650,7 @@ people:
 
   - id: saul
     name: Saul
+    gender: male
     url: https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/
     description: >-
       First king of Israel, a Benjamite of the family of Kish. A man of impressive physical stature, standing head and shoulders taller than all others. Chosen by God to lead Israel against Philistine oppression. Though initially modest, he later became presumptuous and disobedient, leading to his rejection by Jehovah and a tragic end.
@@ -2722,9 +2726,82 @@ people:
         location: Mount Gilboa
         url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=In%20the%20ensuing%20conflict%20with%20the%20Philistines"
     died: -1077
+    relationships:
+      - type: wife
+        name: Ahinoam
+        key: ahinoam-wife-of-saul
+        note: "Daughter of Ahimaaz (1Sa 14:50)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=The%20name%20of%20his%20wife%20was%20Ahinoam"
+      - type: son
+        personId: jonathan
+        note: "Eldest son; commanded a division of Saul’s army (1Sa 13:2; 14:49)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=placing%202%2C000%20under%20himself%20and%20the%20remainder%20under%20his%20son%20Jonathan"
+      - type: son
+        name: Ishvi
+        key: ishvi
+        note: "1Sa 14:49."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=Saul%20fathered%20at%20least%20seven%20sons%2C%20Jonathan%2C%20Ishvi%2C%20Malchi%2Dshua"
+      - type: son
+        name: Malchi-shua
+        key: malchi-shua
+        note: "Died with Saul at Mount Gilboa (1Sa 31:2)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=Saul%20fathered%20at%20least%20seven%20sons%2C%20Jonathan%2C%20Ishvi%2C%20Malchi%2Dshua"
+      - type: son
+        name: Abinadab
+        key: abinadab-son-of-saul
+        note: "Died with Saul at Mount Gilboa (1Sa 31:2)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=Saul%20fathered%20at%20least%20seven%20sons%2C%20Jonathan%2C%20Ishvi%2C%20Malchi%2Dshua"
+      - type: son
+        personId: ishbosheth
+        note: "Also called Eshbaal; succeeded Saul over the northern tribes (2Sa 2:8-10; 1Ch 8:33)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=Saul%20fathered%20at%20least%20seven%20sons%2C%20Jonathan%2C%20Ishvi%2C%20Malchi%2Dshua"
+      - type: son
+        name: Armoni
+        key: armoni
+        note: "Son by the concubine Rizpah; handed over to the Gibeonites (2Sa 21:8, 9)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=Saul%20fathered%20at%20least%20seven%20sons%2C%20Jonathan%2C%20Ishvi%2C%20Malchi%2Dshua"
+      - type: son
+        name: Mephibosheth
+        key: mephibosheth-son-of-saul
+        note: "Son by the concubine Rizpah; not Jonathan’s son of the same name (2Sa 21:8)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=Saul%20fathered%20at%20least%20seven%20sons%2C%20Jonathan%2C%20Ishvi%2C%20Malchi%2Dshua"
+      - type: daughter
+        name: Merab
+        key: merab
+        note: "Older daughter; first offered to David, then given to Adriel (1Sa 18:17-19)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=as%20well%20as%20two%20daughters%2C%20Merab%20and%20Michal"
+      - type: daughter
+        name: Michal
+        key: michal
+        note: "Younger daughter; became David’s wife (1Sa 14:49; 18:27)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=as%20well%20as%20two%20daughters%2C%20Merab%20and%20Michal"
+      - type: son-in-law
+        personId: david
+        note: "Saul gave Michal to David, hoping he would fall by the Philistines (1Sa 18:20-27)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=agreed%20to%20give%20his%20daughter%20Michal%20in%20marriage%20to%20David"
+      - type: enemy
+        personId: david
+        note: "Saul came to view David with envious hatred and pursued him for years (1Sa 18:8, 9; 23:14)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=Saul%2C%20therefore%2C%20came%20to%20view%20David%20with%20suspicion%20and%20envious%20hatred"
+      - type: uncle
+        name: Abner
+        key: abner
+        note: "Evidently Saul’s uncle (1Sa 14:50, 51)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=Abner%2C%20evidently%20King%20Saul%E2%80%99s%20uncle"
+      - type: army-chief
+        name: Abner
+        key: abner
+        note: "Chief of Saul’s army (1Sa 14:50; 17:55)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=served%20as%20chief%20of%20the%20Israelite%20army"
+      - type: had-killed
+        name: Ahimelech
+        key: ahimelech
+        note: "Saul had Ahimelech and the priests of Nob put to death for helping David (1Sa 22:11-19)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Saul/#:~:text=Learning%20that%20High%20Priest%20Ahimelech%20had%20assisted%20David%2C%20Saul%20ordered"
 
   - id: jonathan
     name: Jonathan
+    gender: male
     url: https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Jonathan/
     description: >-
       Eldest son of King Saul. Valiant warrior and loyal friend of David. Known for his unselfish support of God's anointed.
@@ -2787,6 +2864,7 @@ people:
 
   - id: ishbosheth
     name: Ishbosheth
+    gender: male
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/ish-bosheth/
     description: "Ish-bosheth, meaning \"Man of Shame,\" was evidently the youngest son of Saul and his successor to the throne. After the death of Saul on the battlefield, Abner, the chief of Saul's forces, installed Ish-bosheth as king over all the tribes except Judah. He was a weak ruler whose short reign was marked by internal and external troubles, and his dynasty came to a humiliating end when he was assassinated by his own captains."
     born: -1117
@@ -2811,6 +2889,7 @@ people:
 
   - id: david
     name: David
+    gender: male
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/david/
     description: "David was the second king of Israel, a fearless warrior, and a skilled musician, poet, and prophet. Recognized as 'a man agreeable to Jehovah’s heart' (1Sa 13:14), he started as a shepherd, defeated Goliath, and endured years as a fugitive fleeing from jealous King Saul. Despite serious sins, such as his affair with Bath-sheba, David proved his right heart condition through genuine repentance and implicit trust in God. His 40-year reign saw Israel’s borders expanded and the organization of the Levites and temple services, and Jehovah made an everlasting Kingdom covenant with him."
     born: -1107
@@ -2899,9 +2978,129 @@ people:
         location: Jerusalem
         url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=After%20a%2040%2Dyear%20reign%20David%20died%20and%20was%20buried%20in%20the%20City%20of%20David"
     died: -1037
+    relationships:
+      - type: father
+        name: Jesse
+        key: jesse
+        note: "David was the youngest of Jesse’s eight sons (1Sa 16:10, 11; 17:12)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=This%20youngest%20of%20Jesse%E2%80%99s%20eight%20sons%20also%20had%20two%20sisters%20or%20half%20sisters"
+      - type: ancestor
+        personId: boaz
+        note: "David descended from Boaz and Ruth (Ru 4:18-22; Mt 1:3-6)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=David%2C%20a%20descendant%20of%20Boaz%20and%20Ruth%2C%20had%20an%20ancestry"
+      - type: ancestor
+        personId: ruth
+        note: "David descended from Boaz and Ruth (Ru 4:18-22; Mt 1:3-6)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=David%2C%20a%20descendant%20of%20Boaz%20and%20Ruth%2C%20had%20an%20ancestry"
+      - type: wife
+        name: Michal
+        key: michal
+        note: "Daughter of Saul, given to David after he presented 200 Philistine foreskins; later given to Palti, then returned to David at Hebron (1Sa 18:20-27; 25:44; 2Sa 3:13-16)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=presented%20Saul%20with%20200%20foreskins%2C%20and%20was%20married%20to%20Michal"
+      - type: wife
+        name: Ahinoam
+        key: ahinoam-of-jezreel
+        note: "Ahinoam from Jezreel, mother of Amnon (1Sa 25:43; 2Sa 3:2)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=in%20addition%20to%20Ahinoam%20from%20Jezreel%2C%20David%20had%20yet%20another%20wife"
+      - type: wife
+        name: Abigail
+        key: abigail-of-carmel
+        note: "Abigail of Carmel, the widow of Nabal (1Sa 25:39-42)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=David%20had%20yet%20another%20wife%2C%20Abigail%20of%20Carmel"
+      - type: relations-with
+        name: Bath-sheba
+        key: bath-sheba
+        note: "While she was the wife of Uriah the Hittite (2Sa 11:2-5)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=David%20had%20the%20woman%20brought%20to%20his%20palace%2C%20where%20he%20had%20relations%20with%20her"
+      - type: wife
+        name: Bath-sheba
+        key: bath-sheba
+        note: "Married after Uriah’s death; mother of Solomon, Shimea, Shobab, and Nathan (2Sa 11:27; 1Ch 3:5)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=David%20married%20the%20widow%20before%20the%20townspeople%20were%20aware%20of%20her%20pregnancy"
+      - type: son
+        personId: amnon
+        note: "Firstborn son, by Ahinoam (2Sa 3:2)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=David%E2%80%99s%20firstborn%20son%20Amnon%20raped%20his%20own%20half%20sister%20Tamar"
+      - type: son
+        personId: absalom
+        note: "Third son, by Maacah (2Sa 3:3)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=Absalom%2C%20the%20third%20and%20beloved%20son%20of%20David"
+      - type: son
+        personId: adonijah
+        note: "Fourth son, by Haggith (2Sa 3:4)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=His%20fourth%20son%2C%20Adonijah%2C%20without%20the%20knowledge%20or%20consent%20of%20his%20father"
+      - type: son
+        personId: solomon
+        note: "Son by Bath-sheba; Jehovah’s choice as successor (1Ki 1:30; 1Ch 28:5)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=he%20moved%20quickly%20to%20have%20his%20son%20Solomon%2C%20Jehovah%E2%80%99s%20choice%2C%20officially%20installed"
+      - type: son
+        name: Shimea
+        key: shimea-son-of-david
+        note: "Son by Bath-sheba (1Ch 3:5)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Bath-sheba/#:~:text=She%20also%20had%20three%20other%20sons%2C%20Shimea%2C%20Shobab%2C%20and%20Nathan"
+      - type: son
+        name: Shobab
+        key: shobab-son-of-david
+        note: "Son by Bath-sheba (1Ch 3:5)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Bath-sheba/#:~:text=She%20also%20had%20three%20other%20sons%2C%20Shimea%2C%20Shobab%2C%20and%20Nathan"
+      - type: son
+        name: Nathan
+        key: nathan-son-of-david
+        note: "Son by Bath-sheba; not Nathan the prophet. Through him came Jesus’ mother Mary (1Ch 3:5; Lu 3:31)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Bath-sheba/#:~:text=She%20also%20had%20three%20other%20sons%2C%20Shimea%2C%20Shobab%2C%20and%20Nathan"
+      - type: daughter
+        personId: tamar
+        note: "Full sister of Absalom and half sister of Amnon (2Sa 13:1)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=David%E2%80%99s%20firstborn%20son%20Amnon%20raped%20his%20own%20half%20sister%20Tamar"
+      - type: anointed-by
+        personId: samuel
+        note: "Samuel anointed the youngest of Jesse’s sons as future king; David later took refuge with him in Ramah (1Sa 16:13; 19:18)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=Samuel%2C%20sent%20by%20God%20to%20the%20house%20of%20Jesse%20to%20anoint%20one%20of%20his%20sons"
+      - type: prophet
+        personId: nathan
+        note: "Rebuked David over Bath-sheba and Uriah (2Sa 12:1-12)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=By%20the%20mouth%20of%20the%20prophet%20Nathan%2C%20Jehovah%20pronounced"
+      - type: friend
+        personId: jonathan
+        note: "Saul’s son made a lifelong covenant of friendship with David (1Sa 18:1-4; 20:42)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=Saul%E2%80%99s%20own%20son%20Jonathan%20concluded%20with%20him%20a%20lifelong%20covenant%20of%20mutual%20love%20and%20friendship"
+      - type: showed-kindness-to
+        personId: mephibosheth
+        note: "For Jonathan’s sake, David restored Saul’s land to Jonathan’s son and had him eat at the king’s table (2Sa 9:1-13)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=the%20benefits%20of%20which%20extended%20to%20Jonathan%E2%80%99s%20son%20Mephibosheth%20and%20grandson%20Mica"
+      - type: army-chief
+        name: Joab
+        key: joab
+        note: "Commander of David’s army (2Sa 8:16; 11:14-17)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=secret%20instructions%20to%20the%20commander%20Joab%20to%20have%20Uriah%20put%20in%20the%20front%20lines"
+      - type: priest
+        name: Ahimelech
+        key: ahimelech
+        note: "High priest at Nob who gave the fleeing David holy bread and Goliath’s sword (1Sa 21:1-9)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=stopping%20on%20the%20way%20to%20see%20High%20Priest%20Ahimelech%20in%20Nob"
+      - type: mighty-man
+        name: Uriah the Hittite
+        key: uriah-the-hittite
+        note: "One of David’s mighty men; husband of Bath-sheba (2Sa 23:39)."
+        url: "https://www.jw.org/en/library/books/Insight-on-the-Scriptures/Bath-sheba/#:~:text=First%20the%20wife%20of%20Uriah%20the%20Hittite%2C%20one%20of%20David%E2%80%99s%20mighty%20men"
+      - type: had-killed
+        name: Uriah the Hittite
+        key: uriah-the-hittite
+        note: "David had Joab put Uriah in the front lines so that he would be killed (2Sa 11:14-17)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=secret%20instructions%20to%20the%20commander%20Joab%20to%20have%20Uriah%20put%20in%20the%20front%20lines"
+      - type: killed
+        name: Goliath
+        key: goliath
+        note: "The Philistine champion, felled with a sling stone (1Sa 17:45-51)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=Suddenly%20David%20hurls%20the%20stone%20in%20his%20sling%20and%20brings%20the%20enemy%20champion%20down"
+      - type: rival
+        personId: ishbosheth
+        note: "Saul’s son, made king over the other tribes while David ruled Judah from Hebron (2Sa 2:8-11)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/david/#:~:text=Saul%E2%80%99s%20son%20Ish%2Dbosheth%20was%20made%20king%20of%20the%20other%20tribes"
 
   - id: nathan
     name: Nathan
+    gender: male
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/nathan/
     description: "A prophet of Jehovah during David's reign, possibly of the tribe of Levi. He was instrumental in announcing the Kingdom covenant to David, reproving him for his sin with Bath-sheba, and securing the throne for Solomon. He also served as a Bible writer, recording acts of David and Solomon."
     born: -1090
@@ -2947,6 +3146,7 @@ people:
 
   - id: mephibosheth
     name: Mephibosheth
+    gender: male
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/mephibosheth/
     description: "The son of Jonathan and grandson of King Saul. He was crippled in both feet at age five while fleeing with his nurse. Out of loving-kindness and his covenant with Jonathan, King David restored Saul's property to him and had him eat at the royal table constantly."
     born: -1082
@@ -2985,6 +3185,7 @@ people:
 
   - id: amnon
     name: Amnon
+    gender: male
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/amnon/
     description: "David's firstborn son by Ahinoam the Jezreelitess. He developed a selfish, passionate desire for his half-sister Tamar and forcibly violated her. Two years later, her full brother Absalom had Amnon murdered in revenge."
     born: -1077
@@ -3010,6 +3211,7 @@ people:
 
   - id: tamar
     name: Tamar
+    gender: female
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/tamar/
     description: "A beautiful daughter of King David and full sister of Absalom. Her oldest half-brother Amnon became infatuated with her and forcibly violated her. She was consoled by Absalom, who later avenged her by having Amnon murdered."
     born: -1076
@@ -3031,6 +3233,7 @@ people:
 
   - id: absalom
     name: Absalom
+    gender: male
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/absalom/
     description: "The third son of David, born at Hebron. He was known for his outstanding physical beauty and luxuriant hair. He murdered his half-brother Amnon for violating his sister Tamar, and later led a failed rebellion against his father David that resulted in his death."
     born: -1075
@@ -3067,6 +3270,7 @@ people:
 
   - id: adonijah
     name: Adonijah
+    gender: male
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/adonijah/
     description: "David's fourth son, born of Haggith in Hebron. He attempted to usurp the throne before David's death, but his plot was thwarted by Nathan the prophet. He was later executed by Solomon after making a suspicious request for David's concubine Abishag."
     born: -1074
@@ -3098,6 +3302,7 @@ people:
 
   - id: solomon
     name: Solomon
+    gender: male
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/solomon/
     description: "Son of King David and Bath-sheba, also named Jedidiah (Beloved of Jah). Third king of Israel, reigning from 1037 to 998 B.C.E. Renowned for his wisdom, peaceable reign, and construction of Jehovah's temple in Jerusalem. Under his rule, Israel reached its peak prosperity and territorial extent. However, in his old age, his foreign wives inclined his heart to follow other gods."
     born: -1064

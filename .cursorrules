@@ -56,3 +56,13 @@ When asked to "enhance" data for a biblical figure, follow this strict protocol:
     -   **Descriptions**: Update event descriptions to be detailed and source-backed **REQUIRED**: Explicitly explain the **basis** for the date. Do not just say "Date estimated." Explain the specific synchronism, age assumption, or bible verse sequence used to derive the number (e.g., "Date Reasoning: Synchronized with the 15th year of Amaziah per 2 Ki 14:23").
     -   **URL**: Ensure EVERY life event has a specific text fragment URL (`#:~:text=`) that points to the specific text that provides a basis for the description and date. If the text mentions a time period (e.g., "In the 37th year of Joash"), HIGHLIGHT THAT specific text to justify your date. 
     -   **imageURL**: Do not remove the imageURL field. It is used to display a picture of the life event from jw.org.
+
+# Relationships Protocol
+People may have a `gender` (`male` | `female`) and a `relationships` array. Types live in `src/data/relationshipTypes.ts`.
+1.  **Direction**: `type` describes what the OTHER person is to this person. On David, `type: wife, name: Michal` means Michal is David's wife.
+2.  **Store once**: The reverse link is derived automatically (Solomon shows "Father: David" from David's `son: solomon`). Do not add the mirror entry to the other person.
+3.  **Target**: Use `personId` when the person is in the dataset. Otherwise use `name` plus a unique kebab-case `key` (e.g. `nathan-son-of-david`), and reuse the same `key` everywhere that person appears so they merge into one node. A `key` must never equal an existing dataset id.
+4.  **Types**: Use a registry key (`spouse`, `child`, `prophet`, …) or an alias that implies gender (`father`, `wife`, `son`, `daughter`, `uncle`, …). To add a new type, add it AND its inverse to the registry.
+5.  **Sourcing**: Every relationship needs a `note` (short, with scripture references) and a `url` with a text fragment (`#:~:text=`) highlighting the *Insight* text that states the relationship.
+6.  **Gender**: When adding relationships to a person, also set `gender` on them and on the dataset people they link to.
+7.  `npm run build` validates relationships and fails on unknown types or `personId`s.

@@ -5,10 +5,21 @@ import { formatDateWithCertainty } from '../utils/time';
 import { getCategoryColor } from '../utils/colors';
 import type { Person, TimelineEvent } from '../types';
 import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue';
+import { hasRelationships } from '../utils/relationships';
+import RelationshipsTab from './RelationshipsTab.vue';
 
 
 const store = useTimelineStore();
-const { selectedEntity } = storeToRefs(store);
+const { selectedEntity, relationshipIndex } = storeToRefs(store);
+
+// Tabs (people only)
+type Tab = 'events' | 'relationships';
+const activeTab = ref<Tab>('events');
+const showRelationships = computed(() =>
+  !!selectedEntity.value && isPerson(selectedEntity.value) &&
+  hasRelationships(relationshipIndex.value, selectedEntity.value.id));
+// Stay on Relationships when moving between related people; fall back otherwise.
+watch(showRelationships, show => { if (!show) activeTab.value = 'events'; });
 
 function close() {
   store.selectEntity(null);
@@ -212,8 +223,18 @@ onBeforeUnmount(() => {
         </button>
       </div>
 
+      <div v-if="showRelationships" class="panel-tabs" role="tablist">
+        <button role="tab" :aria-selected="activeTab === 'events'" :class="{ on: activeTab === 'events' }" @click="activeTab = 'events'">Life Events</button>
+        <button role="tab" :aria-selected="activeTab === 'relationships'" :class="{ on: activeTab === 'relationships' }" @click="activeTab = 'relationships'">Relationships</button>
+      </div>
+
+      <!-- Relationships tab -->
+      <div v-if="showRelationships && activeTab === 'relationships' && isPerson(selectedEntity)" class="panel-content custom-scrollbar">
+        <RelationshipsTab :person="selectedEntity" />
+      </div>
+
       <!-- Content -->
-      <div class="panel-content custom-scrollbar">
+      <div v-else class="panel-content custom-scrollbar">
 
         <img v-if="isPerson(selectedEntity) && selectedEntity.imageUrl" :src="selectedEntity.imageUrl" class="person-image" />
         <img v-if="isGlobalEvent(selectedEntity) && selectedEntity.imageUrl" :src="selectedEntity.imageUrl" class="event-image" />
@@ -426,6 +447,31 @@ onBeforeUnmount(() => {
   width: 1.5rem;
 }
 
+
+.panel-tabs {
+  display: flex;
+  gap: 1.25rem;
+  padding: 0 1.5rem;
+  border-bottom: 1px solid $color-border-main;
+  flex-shrink: 0;
+
+  button {
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    padding: 0.5rem 0;
+    margin-bottom: -1px;
+    font-size: $font-size-sm;
+    color: $color-fg-secondary;
+    cursor: pointer;
+
+    &:hover { color: $color-fg-primary; }
+    &.on {
+      color: $color-fg-primary;
+      border-bottom-color: $color-fg-accent;
+    }
+  }
+}
 
 .panel-content {
   flex: 1;

@@ -4,6 +4,7 @@ import type { Person, TimelineEvent } from '../types';
 import chronologyData from '../data/chronology';
 import { countYears } from '../utils/time';
 import { measureTextWidth } from '../utils/measure';
+import { buildRelationshipIndex, validateRelationships } from '../utils/relationships';
 
 export const useTimelineStore = defineStore('timeline', () => {
     // State
@@ -28,6 +29,9 @@ export const useTimelineStore = defineStore('timeline', () => {
         // In a real app, might fetch. Here we load import.
         people.value = chronologyData.people;
         events.value = chronologyData.events;
+        if (import.meta.env.DEV) {
+            for (const err of validateRelationships(people.value)) console.error(`[relationships] ${err}`);
+        }
     }
 
     function selectEntity(entity: Person | TimelineEvent | null) {
@@ -79,6 +83,8 @@ export const useTimelineStore = defineStore('timeline', () => {
     const totalWidth = computed(() => {
         return totalYears.value * scale.value;
     });
+
+    const relationshipIndex = computed(() => buildRelationshipIndex(people.value));
 
     const layoutRows = computed(() => {
         const currentYear = new Date().getFullYear();
@@ -175,6 +181,7 @@ export const useTimelineStore = defineStore('timeline', () => {
         endDate,
         totalWidth,
         layoutRows,
+        relationshipIndex,
         today: 2026, // or computed
         selectedEntity,
         highlightedId,
