@@ -182,6 +182,210 @@ people:
       - startDate: 1971
         title: Started pioneering
 
+  - id: milton-henschel
+    name: Milton Henschel
+    born: 1920
+    lifeEvents:
+      - startDate: 1920
+        title: M.G. Henschel born
+      - startDate: 1992
+        title: Becomes President of Watch Tower Society
+      - startDate: 2003
+        title: Henschel dies
+    died: 2003
+
+  - id: don-adams
+    name: Don Adams
+    born: 1925
+    lifeEvents:
+      - startDate: 1925
+        title: D.A. Adams born
+      - startDate: 2000
+        title: Becomes President of Watch Tower Society
+      - startDate: 2019
+        title: Adams dies
+    died: 2019
+
+  - id: robert-ciranko
+    name: Robert Ciranko
+    born: 1947
+    living: true
+    lifeEvents:
+      - startDate: 1947
+        title: R. Ciranko born
+      - startDate: 2014
+        title: Becomes President of Watch Tower Society
+
+  - id: carey-barber
+    name: Carey Barber
+    born: 1905
+    lifeEvents:
+      - startDate: 1905
+        title: C.W. Barber born
+      - startDate: 1977
+        title: GB appointment
+      - startDate: 2007
+        title: Barber dies
+    died: 2007
+
+  - id: john-barr
+    name: John Barr
+    born: 1913
+    lifeEvents:
+      - startDate: 1913
+        title: J.E. Barr born
+      - startDate: 1977
+        title: GB appointment
+      - startDate: 2010
+        title: Barr dies
+    died: 2010
+
+  - id: albert-schroeder
+    name: Albert Schroeder
+    born: 1911
+    lifeEvents:
+      - startDate: 1911
+        title: A.D. Schroeder born
+      - startDate: 1974
+        title: GB appointment
+      - startDate: 2006
+        title: Schroeder dies
+    died: 2006
+
+  - id: lyman-swingle
+    name: Lyman Swingle
+    born: 1910
+    lifeEvents:
+      - startDate: 1910
+        title: L.A. Swingle born
+      - startDate: 1971
+        title: GB appointment
+      - startDate: 2001
+        title: Swingle dies
+    died: 2001
+
+  - id: karl-klein
+    name: Karl Klein
+    born: 1905
+    lifeEvents:
+      - startDate: 1905
+        title: K.F. Klein born
+      - startDate: 1974
+        title: GB appointment
+      - startDate: 2001
+        title: Klein dies
+    died: 2001
+
+  - id: theodore-jaracz
+    name: Theodore Jaracz
+    born: 1925
+    lifeEvents:
+      - startDate: 1925
+        title: T. Jaracz born
+      - startDate: 1974
+        title: GB appointment
+      - startDate: 2010
+        title: Jaracz dies
+    died: 2010
+
+  - id: guy-pierce
+    name: Guy Pierce
+    born: 1934
+    lifeEvents:
+      - startDate: 1934
+        title: G.H. Pierce born
+      - startDate: 1999
+        title: GB appointment
+      - startDate: 2014
+        title: Pierce dies
+    died: 2014
+
+  - id: david-splane
+    name: David Splane
+    born: 1944
+    living: true
+    lifeEvents:
+      - startDate: 1944
+        title: D. Splane born
+      - startDate: 1999
+        title: GB appointment
+
+  - id: stephen-lett
+    name: Stephen Lett
+    born: 1949
+    living: true
+    lifeEvents:
+      - startDate: 1949
+        title: S. Lett born
+      - startDate: 1999
+        title: GB appointment
+
+  - id: mark-sanderson
+    name: Mark Sanderson
+    born: 1965
+    living: true
+    lifeEvents:
+      - startDate: 1965
+        title: M. Sanderson born
+      - startDate: 2012
+        title: GB appointment
+
+  - id: kenneth-cook
+    name: Kenneth Cook Jr.
+    born: 1940
+    bornCertainty: guess
+    living: true
+    lifeEvents:
+      - startDate: 1940
+        startDateCertainty: guess
+        title: K. Cook Jr. born
+      - startDate: 2018
+        title: GB appointment
+
+  - id: gage-fleegle
+    name: Gage Fleegle
+    born: 1971
+    living: true
+    lifeEvents:
+      - startDate: 1971
+        title: G. Fleegle born
+      - startDate: 2023
+        title: GB appointment
+
+  - id: jeffrey-winder
+    name: Jeffrey Winder
+    born: 1968
+    living: true
+    lifeEvents:
+      - startDate: 1968
+        title: J. Winder born
+      - startDate: 2023
+        title: GB appointment
+
+  - id: william-van-amburgh
+    name: William Van Amburgh
+    born: 1863
+    lifeEvents:
+      - startDate: 1863
+        title: W.E. Van Amburgh born
+      - startDate: 1903
+        title: Becomes Secretary-Treasurer of Watch Tower Society
+      - startDate: 1947
+        title: Van Amburgh dies
+    died: 1947
+
+  - id: hayden-covington
+    name: Hayden Covington
+    born: 1911
+    lifeEvents:
+      - startDate: 1911
+        title: H.C. Covington born
+      - startDate: 1939
+        title: Becomes head of Watch Tower legal department
+      - startDate: 1978
+        title: Covington dies
+    died: 1978
+
 events:
 
   - id: appointed-times-of-the-nations
@@ -243,3 +447,84 @@ events:
       - startDate: 1917
         title: Anglo-America become King of the North
     category: theocratic
+
+  - id: zions-watch-tower
+    title: Zion's Watch Tower Published
+    startDate: 1879
+    category: theocratic
+
+  - id: watch-tower-society-formed
+    title: Zion's Watch Tower Tract Society Formed
+    startDate: 1881
+    category: theocratic
+
+  - id: watch-tower-society-incorporated
+    title: Zion's Watch Tower Tract Society Incorporated
+    startDate: 1884
+    category: theocratic
+
+  - id: rutherford-imprisoned
+    title: J.F. Rutherford and Associates Imprisoned
+    startDate: 1918
+    category: theocratic
+
+  - id: rutherford-released
+    title: J.F. Rutherford and Associates Released
+    startDate: 1919
+    category: theocratic
+
+  - id: cedar-point-1
+    title: First Major Convention at Cedar Point
+    startDate: 1919
+    category: theocratic
+
+  - id: cedar-point-2
+    title: Second Cedar Point Convention
+    startDate: 1922
+    category: theocratic
+
+  - id: name-jehovahs-witnesses
+    title: Adoption of Name "Jehovah's Witnesses"
+    startDate: 1931
+    category: theocratic
+
+  - id: great-multitude
+    title: Identification of the "Great Multitude"
+    startDate: 1935
+    category: theocratic
+
+  - id: gilead-school
+    title: Watchtower Bible School of Gilead Established
+    startDate: 1943
+    category: theocratic
+
+  - id: theocratic-ministry-school
+    title: Theocratic Ministry School Inaugurated
+    startDate: 1943
+    category: theocratic
+
+  - id: nwt-greek-scriptures
+    title: Release of NWT Christian Greek Scriptures
+    startDate: 1950
+    category: theocratic
+
+  - id: nwt-complete
+    title: Complete NWT Released
+    startDate: 1961
+    category: theocratic
+
+  - id: gb-expansion
+    title: Expansion of Governing Body
+    startDate: 1971
+    category: theocratic
+
+  - id: branch-committees
+    title: Branch Committee Arrangement Instituted
+    startDate: 1976
+    category: theocratic
+
+  - id: branch-restructuring
+    title: Restructuring of Corporate Entities
+    startDate: 2000
+    category: theocratic
+
