@@ -5688,55 +5688,118 @@ people:
 
   - id: ezekiel
     name: Ezekiel
+    gender: male
     url: https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel/
-    description: "The son of Buzi, a priest who was among the captives taken to Babylon in 617 B.C.E. Commissioned by the river Chebar, his prophetic life was contemporaneous with Jeremiah and Daniel. His book is distinguished by vivid visions, symbolic actions, and a meticulous dating of his prophecies, focusing on the fall of Jerusalem and its future restoration."
+    description: "The son of Buzi, a priest, and the writer of the Bible book bearing his name; his name means 'God Strengthens.' Taken captive to Babylon with King Jehoiachin in 617 B.C.E., he served as both priest and prophet to the Jewish exiles by the river Chebar, contemporaneous with Jeremiah in Jerusalem and Daniel in the Babylonian court. Appointed by Jehovah as a watchman, he warned an obstinate people of Jerusalem's destruction through visions, allegories, and symbolic actions, and after the city's fall he proclaimed the hope of restoration. He was outstanding in energy, courage, obedience, and zeal for the worship of God."
     born: -643
     bornCertainty: guess
+    imageUrl: https://cms-imgp.jw-cdn.org/img/p/1102017163/univ/art/1102017163_univ_sqr_lg.jpg
     lifeEvents:
       - startDate: -643
         startDateCertainty: guess
-        title: Ezekiel Born
+        title: Ezekiel Born (Eze 1:1)
         location: Judah
-        description: "Born into a priestly family, Ezekiel was likely well acquainted with the temple and the Law during his youth in Judah. Date Reasoning: He began his duties as a prophet in 'the thirtieth year' (Eze 1:1), which seems to refer to his age in 613 B.C.E."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel/#:~:text=The%20son%20of%20Buzi%2C%20a%20priest"
+        description: "Born into a priestly family as the son of Buzi, Ezekiel grew up in Judah during part of the reign of righteous King Josiah and was undoubtedly well acquainted with the temple, its arrangement, and the Law. Jeremiah was prophesying in Jerusalem during Ezekiel's youth. Date Reasoning: 'The thirtieth year' of Eze 1:1 seems to refer to Ezekiel's age when he was commissioned in 613 B.C.E., so 613 + 30 = 643 B.C.E."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel/#:~:text=%E2%80%9CThe%20thirtieth%20year%E2%80%9D%20seems%20to%20have%20reference%20to%20Ezekiel%E2%80%99s%20age"
       - startDate: -617
         startDateCertainty: exact
-        title: Exile to Babylon (2 Ki 24:11-16)
+        title: Exile to Babylon (2 Ki 24:11-17; Eze 1:1-3)
         location: Babylonia
-        description: "Ezekiel is among the captives taken to Babylon by Nebuchadnezzar along with King Jehoiachin. Date Reasoning: Biblical and secular records place the second exile of Jews to Babylon in 617 B.C.E."
+        description: "When King Jehoiachin surrendered Jerusalem, Nebuchadnezzar took the foremost people of the land to Babylon, including the royal family, princes, mighty men, craftsmen, and Ezekiel the son of Buzi the priest. The exiles settled by the river Chebar, where they were permitted to have their own houses and engage in business. Date Reasoning: Jehoiachin's surrender and the accompanying deportation took place in 617 B.C.E."
         url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel/#:~:text=among%20the%20captives%20taken%20to%20Babylon%20by%20Nebuchadnezzar%20along%20with%20Jehoiachin%20in%20617%C2%A0B.C.E."
       - startDate: -613
         startDateCertainty: exact
-        title: Commissioned as Prophet (Eze 1:1-3)
+        title: Commissioned as Prophet (Eze 1:1–3:11)
         location: River Chebar, Babylonia
-        description: "In the fifth year of Jehoiachin's exile, Ezekiel receives his first visions of God and begins his prophetic work among the Jews. Date Reasoning: Ezekiel explicitly dates his first vision to the fifth year of the exile (613 B.C.E.)."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel/#:~:text=first%20visions%20of%20God%20came%20to%20him%20in%20%E2%80%9Cthe%20thirtieth%20year%2C%20in%20the%20fourth%20month%2C%20on%20the%20fifth%20day%20of%20the%20month%E2%80%9D"
+        description: "By the river Chebar, Ezekiel sees an awe-inspiring vision of Jehovah's glory on his throne, attended by four-faced, winged living creatures accompanied by wheels within wheels. Addressed as 'son of man,' he is commissioned as a prophet to the rebellious house of Israel and made to eat a book roll that is sweet as honey in his mouth. Date Reasoning: Ezekiel dates the vision to 'the thirtieth year, in the fourth month, on the fifth day,' in 'the fifth year of the exile of King Jehoiachin' (Eze 1:1, 2); counting from the 617 B.C.E. exile gives 613 B.C.E."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/bible-book-number-26-ezekiel/#:~:text=It%20was%20in%20the%20fifth%20year%20of%20Jehoiachin%E2%80%99s%20exile%2C%20613%C2%A0B.C.E.%2C%20that%20Ezekiel%20was%20commissioned%20by%20Jehovah%20as%20prophet"
+        imageUrl: https://cms-imgp.jw-cdn.org/img/p/202026400/univ/art/202026400_univ_lsr_lg.jpg
+      - startDate: -613
+        startDateCertainty: circa
+        title: Appointed Watchman at Tel-abib (Eze 3:15-21)
+        location: Tel-abib, Babylonia
+        description: "At Jehovah's command Ezekiel takes up dwelling among the exiles at Tel-abib by the river Chebar. There Jehovah appoints him as 'a watchman to the house of Israel'; if he failed to deliver the warning, he would be bloodguilty for their lives. Date Reasoning: Eze 3:15, 16 places this 'at the end of seven days' after his initial vision in 613 B.C.E."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel/#:~:text=At%20Jehovah%E2%80%99s%20command%20he%20took%20up%20dwelling%20among%20the%20exiles%20at%20Tel%2Dabib%20by%20the%20river%20Chebar"
+      - startDate: -613
+        startDateCertainty: circa
+        title: Enacts the Siege of Jerusalem (Eze 4:1–5:17)
+        location: Tel-abib, Babylonia
+        description: "Jehovah tells Ezekiel to engrave a sketch of Jerusalem on a brick and stage a mock siege against it, lying 390 days on his left side and 40 days on his right side while subsisting on a meager diet, a tableau containing an important 'day for a year' time prophecy. He then shaves his hair and beard, burning, striking, and scattering it in thirds to portray the calamitous end of the siege. Date Reasoning: The account follows directly after his 613 B.C.E. commission (Eze 1–3) and precedes the next dated vision of 612 B.C.E. (Eze 8:1); the 430 days of the tableau would have extended into 612 B.C.E."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/bible-book-number-26-ezekiel/#:~:text=he%20is%20to%20lie%20before%20the%20brick%20390%20days%20on%20his%20left%20side%20and%2040%20days%20on%20his%20right%20side"
+        imageUrl: https://cms-imgp.jw-cdn.org/img/p/1102017166/univ/art/1102017166_univ_cnt_4_xl.jpg
+      - startDate: -612
+        startDateCertainty: exact
+        title: Vision of Apostasy at the Temple (Eze 8:1–11:25)
+        location: Babylonia
+        description: "While the older men of Judah sit before him in his house, Ezekiel is transported in vision to Jerusalem, where he sees detestable idolatry in Jehovah's temple: 70 elders worshiping wall carvings, women weeping for Tammuz, and 25 men bowing to the sun. He sees a man in linen mark those sighing over the detestable things and six executioners strike down the rest, and he then relates the vision to the exiles. Date Reasoning: Eze 8:1 dates the vision to 'the sixth year, in the sixth month, on the fifth day' of the exile, which is 612 B.C.E."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/bible-book-number-26-ezekiel/#:~:text=It%20is%20now%20612%C2%A0B.C.E.%20In%20a%20vision%20Ezekiel%20is%20transported%20to%20faraway%20Jerusalem"
+      - startDate: -612
+        startDateCertainty: circa
+        title: Acts Out the Exile (Eze 12:1-16)
+        location: Tel-abib, Babylonia
+        description: "As a portent, Ezekiel brings his luggage for exile out of his house by day and at night goes out through a hole dug in the wall with his face covered, showing that Jerusalem's inhabitants and their chieftain would go 'into exile, into captivity.' Date Reasoning: This section (Eze 12–19) is arranged chronologically between the vision dated to 612 B.C.E. (Eze 8:1) and the elders' inquiry dated to 611 B.C.E. (Eze 20:1)."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/bible-book-number-26-ezekiel/#:~:text=he%20brings%20out%20of%20his%20house%20his%20luggage%20for%20exile"
+      - startDate: -611
+        startDateCertainty: exact
+        title: Elders Inquire of Jehovah (Eze 20:1–23:49)
+        location: Babylonia
+        description: "The elders among the exiles again come to Ezekiel to inquire of Jehovah, and he recites Israel's long history of rebellion. He foretells that Jerusalem will become 'a ruin, a ruin, a ruin' and that the crown will be given to the one 'who has the legal right,' and he illustrates the unfaithfulness of Samaria and Judah as the sisters Oholah and Oholibah. Date Reasoning: Eze 20:1 dates this to 'the seventh year, in the fifth month, on the tenth day' of the exile, which is 611 B.C.E."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/bible-book-number-26-ezekiel/#:~:text=Time%20has%20moved%20on%20to%20611%C2%A0B.C.E.%20Again%20the%20elders%20among%20the%20exiles%20come%20to%20Ezekiel"
       - startDate: -609
         startDateCertainty: exact
-        title: Death of Ezekiel's Wife (Eze 24:16-18)
+        title: Death of Ezekiel's Wife (Eze 24:1-27)
         location: Babylonia
-        description: "Jehovah takes away the 'thing desirable' to Ezekiel's eyes as a sign that Jerusalem would be profaned. Date Reasoning: Ezekiel dates this sign to the ninth year of the exile, in the tenth month, on the tenth day (609 B.C.E.)."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel/#:~:text=Ezekiel%20says%20that%20he%20received%20his%20commission%20by%20the%20river%20Chebar%20in%20the%20fifth%20year%20of%20the%20exile"
+        description: "On the day the king of Babylon lays siege to Jerusalem, Jehovah takes away 'the thing desirable to [Ezekiel's] eyes,' his wife. Commanded not to weep or show signs of mourning, Ezekiel obeys as a sign to the exiles that Jehovah would profane his sanctuary and that Jerusalem would be destroyed. He is told to speak no more to the exiles until an escapee arrives with news of the city's fall. Date Reasoning: Eze 24:1, 2 dates this to 'the ninth year, in the tenth month, on the tenth day,' the day Nebuchadnezzar began the final siege of Jerusalem in 609 B.C.E."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/bible-book-number-26-ezekiel/#:~:text=It%20is%20609%C2%A0B.C.E.%20Jehovah%20announces%20to%20Ezekiel%20that%20the%20king%20of%20Babylon%20has%20besieged%20Jerusalem"
+      - startDate: -609
+        startDateCertainty: circa
+        title: Prophecies Against the Nations (Eze 25:1–32:32)
+        location: Babylonia
+        description: "During the siege of Jerusalem, Ezekiel turns his attention to the pagan nations that would rejoice over Israel's downfall, pronouncing Jehovah's judgments on Ammon, Moab, Edom, Philistia, Tyre, Sidon, and Egypt. His prophecy that Tyre would be scraped bare was fulfilled in part by Nebuchadnezzar's 13-year siege and completely by Alexander the Great in 332 B.C.E. Date Reasoning: These prophecies were delivered during the siege of Jerusalem (609–607 B.C.E.), with dated oracles in the 10th, 11th, and 12th years of the exile (Eze 26:1; 29:1; 30:20; 31:1; 32:1)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel/#:~:text=During%20the%20siege%20of%20Jerusalem%2C%20Ezekiel%20turned%20prophetic%20attention%20to%20the%20pagan%20nations"
       - startDate: -607
         startDateCertainty: exact
-        title: News of Jerusalem's Fall (Eze 33:21)
+        title: News of Jerusalem's Fall (Eze 33:21, 22)
         location: Babylonia
-        description: "An escapee from Jerusalem arrives in Babylon to report that the city has been struck down. Date Reasoning: Ezekiel records the arrival of the news in the 12th year of the exile, in the 10th month (607 B.C.E.)."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel/#:~:text=This%20was%20all%20really%20for%20the%20purpose%20of%20a%20sign%20to%20the%20Israelites%20there%20in%20Babylonian%20captivity%20that%20Jehovah%20would%20profane%20his%20sanctuary"
+        description: "An escapee arrives from Jerusalem to tell Ezekiel: 'The city has been struck down!' Jehovah opens the prophet's mouth, and Ezekiel, now free to speak again to the exiles, tells them that any thoughts of rescuing Judah are futile. Though they come to hear him, he is to them like a singer of love songs, and they pay no attention. Date Reasoning: Eze 33:21 dates the escapee's arrival to the tenth month, on the fifth day, after Jerusalem's destruction in 607 B.C.E. (the Masoretic text reads the 12th year; other manuscripts read the 11th)."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/bible-book-number-26-ezekiel/#:~:text=But%20now%20it%20is%20607%C2%A0B.C.E.%2C%20the%20fifth%20day%20of%20the%20tenth%20month."
+      - startDate: -607
+        startDateCertainty: circa
+        title: Prophesies Restoration (Eze 34:1–39:29)
+        location: Babylonia
+        description: "After the fall of Jerusalem, the tone of Ezekiel's prophesying changes. He condemns Israel's greedy shepherds and Seir and builds faith in Jehovah's promise that Israel would be revived, regathered, and united under 'my servant David' in a covenant of peace, as illustrated by the valley of dry bones and the joining of two sticks. Date Reasoning: These prophecies follow the arrival of news of Jerusalem's fall in 607 B.C.E. (Eze 33:21) and precede the temple vision of 593 B.C.E. (Eze 40:1)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel/#:~:text=Subsequent%20to%20the%20fall%20of%20Jerusalem%20the%20tone%20of%20Ezekiel%E2%80%99s%20prophesying%20was%20changed"
       - startDate: -593
         startDateCertainty: exact
-        title: Vision of the Temple (Eze 40:1)
+        title: Vision of the Temple (Eze 40:1–48:35)
         location: Babylonia
-        description: "Ezekiel is given a detailed vision of a future temple and its arrangements. Date Reasoning: Ezekiel explicitly dates this vision to the 25th year of the exile (593 B.C.E.)."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel-book-of/#:~:text=Ezekiel%20explicitly%20dates%20his%20prophecies%2C%20giving%20not%20only%20the%20year%20of%20King%20Jehoiachin%E2%80%99s%20exile%20but%20also%20the%20month%20and%20day"
+        description: "Jehovah transports Ezekiel in vision to a very high mountain in the land of Israel, where an angel measures out a detailed temple, its courtyards, and its altar, and Ezekiel sees the glory of the God of Israel coming from the east. He receives instructions on the priests, the chieftain, and the apportioning of the land, providing encouragement to repentant exiles. This visionary temple was prophetic of something in the far-distant future, for no such temple was ever actually constructed. Date Reasoning: Eze 40:1 dates the vision to 'the twenty-fifth year of our exile,' 'the fourteenth year after the city had been struck down,' which is 593 B.C.E."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/bible-book-number-26-ezekiel/#:~:text=We%20come%20to%20the%20year%20593%C2%A0B.C.E.%20It%20is%20the%2014th%20year%20since%20the%20destruction%20of%20Solomon%E2%80%99s%20temple"
       - startDate: -591
         startDateCertainty: exact
-        title: Last Dated Prophecy (Eze 29:17)
+        title: Last Dated Prophecy (Eze 29:17-20)
         location: Babylonia
-        description: "Ezekiel records his final dated vision involving the conquest of Egypt. Date Reasoning: The prophecy is dated to the 27th year of the exile (591 B.C.E.)."
-        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel-book-of/#:~:text=It%20covers%20a%20period%20of%20approximately%2022%20years%2C%20from%20613%20to%20about%20591%C2%A0B.C.E."
+        description: "Ezekiel receives his last dated prophecy: Jehovah would give Egypt to Nebuchadnezzar as wages for his service against Tyre, from which he gained very little spoil. Ezekiel inserts this revelation topically among his earlier prophecies against Egypt. Date Reasoning: Eze 29:17 dates it to 'the twenty-seventh year, in the first month, on the first day' of the exile, which is 591 B.C.E., at least 22 years into his prophetic work."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel/#:~:text=his%20last%20dated%20prophecy%20being%20in%20the%2027th%20year%20of%20the%20exile"
+      - startDate: -591
+        startDateCertainty: circa
+        title: Completes Book of Ezekiel
+        location: Babylonia
+        description: "Ezekiel completes the writing of his book, noted for its visions, allegories, symbolic actions, and the meticulous care with which he dated his prophecies by the year, month, and day of Jehoiachin's exile. Date Reasoning: The book covers approximately 22 years, from 613 to about 591 B.C.E., and was likely completed shortly after his last dated prophecy (Eze 29:17)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel-book-of/#:~:text=may%20have%20completed%20writing%20the%20book%20in%20Babylonia%20in%20about%20the%20year%20591%C2%A0B.C.E."
     died: -591
     diedCertainty: after
+    relationships:
+      - type: father
+        name: "Buzi"
+        key: buzi-father-of-ezekiel
+        note: "Ezekiel's father, a priest (Eze 1:3)."
+        url: "https://www.jw.org/en/library/books/insight-on-the-scriptures/ezekiel/#:~:text=The%20son%20of%20Buzi%2C%20a%20priest"
+      - type: wife
+        name: "Ezekiel's wife"
+        key: wife-of-ezekiel
+        note: "Died the day Nebuchadnezzar began the final siege of Jerusalem (Eze 24:1, 2, 16-18)."
+        url: "https://www.jw.org/en/library/books/All-Scripture-Is-Inspired-of-God-and-Beneficial/bible-book-number-26-ezekiel/#:~:text=He%20was%20married%2C%20but%20his%20wife%20died%20on%20the%20day%20that%20Nebuchadnezzar%20began%20his%20final%20siege%20of%20Jerusalem"
 
   - id: obadiah
     name: Obadiah
